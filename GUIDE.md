@@ -1,0 +1,58 @@
+# ItsVoidz story Shorts
+
+Everything is drawn, voiced and scored by code: a small 3D renderer in C, a free text-to-speech voice, and music and sound effects generated from scratch. There is no stock footage, no paid service and nothing copyrighted.
+
+## Steps
+1. `bash setup.sh` from this folder (installs packages, downloads the voice from GitHub).
+2. Read `POSTED.md`, the list of every story so far. Never repeat a plot, twist, main character or title.
+3. Write each story as `stories/<id>.py`. Read two or three files in `examples/` first: they are the best guide to the kit.
+4. `python3 kit/make.py stories/X.py info` for length and line timings. Aim for 40 to 58 seconds, never 60 or more.
+5. `python3 kit/make.py stories/X.py sheet 1` and look at `work/X_sheet.jpg`. Fix the list under "Look for" and preview again (`sheet 2 3,7` = two frames each of shots 3 and 7).
+6. `./run.sh X Y ...` renders two at a time, about 11 minutes a pair. Run at most two stories per foreground command, with the 10 minute limit in mind, or in the background while you write the next ones.
+7. `./check.sh X Y ...` then look at every `work/X_film.jpg`. To fix one shot in a finished video without redoing it: `python3 kit/make.py stories/X.py patch out/X.mp4 12,14` (only if the words, and so the timing, have not changed).
+8. `./publish.sh YYYY-MM-DD X Y ...` puts the finished videos on the `videos` branch and prints a public link for each.
+9. `out/X.json` holds the title, description, tags and length for the upload.
+
+## Two styles
+- `style='stick'`: flat stickman characters in a 3D world, white captions, voice am_michael. Realistic-ish stories, football, comedy, facts with a twist. Title in normal case.
+- `style='block'`: toy block people, neon yellow captions, voice am_puck at speed about 1.0. Odd-town stories: "In this town, ..." rule, "See that guy?", "My name's ...", one strange exception, then a dark or funny twist.
+
+Mix every batch: roughly half and half, and across horror, comedy, football or another sport, mystery, riddles, and true facts. Vary the setting, the opening line, the structure and the ending. Do not make ten versions of one template: viewers skip it, and YouTube does not pay for mass-produced, near-identical videos.
+
+## Writing rules
+- First line is the hook, under 3 seconds, and it says the strange thing outright. Something moves in the first frame.
+- 110 to 165 words. Short spoken sentences. One idea per shot, 12 to 17 shots, 2 to 6 seconds each.
+- A turn around the middle and a last line worth rewatching for. No "like and subscribe".
+- Everything original. No existing channel's plots or characters, no brands, films, games, real people, real clubs or song lyrics.
+- Family friendly: spooky is fine; no gore, no self-harm, no dangerous stunts to copy, no slurs, nothing about real tragedies.
+- Any real fact or number in a story must be looked up first. If it can't be confirmed, make it clearly fiction or leave it out.
+- Numbers and names the voice might misread: `[286|two hundred and eighty six]` shows the first and says the second.
+- If the story says "he" or "she", the character must match.
+
+## The kit in brief
+```
+from props import *; from make import Story
+S=Story(id,title,'stick'|'block',voice=,speed=,music='bright|sneaky|sport|wonder|horror|night',desc=,tags=[...])
+S.proper=('nell',)            # names to keep capitalised in block captions
+W=World(mood,seed)            # day noon sunset dusk night storm noir alarm indoor office dim desert
+W.add(mesh,x,y,z,ry,sc); W.sign(tex,w,h,x,y,z); W.sr=17   # sr = shadow radius around the action
+S.shot("words",W,cam,draw,sfx=[(0,'whoosh'),('word-0.2','boom',.8)],hold=.3,flash=,lines=,env=,cap=)
+cam = ((eye),(target),fov)  or  (start,end) for a move
+def draw(F): F.t seconds, F.u 0..1, F.at('word',n) seconds since that word was said (negative before)
+F.who(SPEC,x,z,y=,face=,pose=,ry=,sc=,rot=,talk=True)  SPEC=dict(top=,pants=,hat=,hair=,num=,badge=,tie=,tash=,skin=)
+F.add(mesh,T(x,y,z)@RY(a)@Sc(k)) F.sign F.glow F.light F.burst F.puff F.stars F.rain F.snow F.shake F.flash F.fade
+```
+- `Sc` is scale in story files (`S` is the story).
+- Faces: smile neutral happy shock scream angry sad cry deadpan smug worried sleep creepy blank shadow shadowhappy.
+- Poses: idle walk run wave point pointside(block) pointup hips shrug cheer scared think cross(stick) hold sit drive dive(stick) save(stick) kick ready(stick) sleep type press(stick) laugh(stick) float(block) sad(block) sneak(block).
+- Hats, stick: cap beanie hard police top captain mask spiky bun hairlong comb headset crown. Block: short spiky bun long side cap beanie police top hard crown headset bald.
+- Props are in `kit/props.py`, sounds in `kit/audio.py` (`sfx`), and both are easy to add to.
+- People are about 1.8 tall and stand at y=0; the camera usually sits at z 4 to 11, y 1.2 to 2.4, looking down -z.
+
+## Look for
+- Heads, hands or signs cut off at the edges, including at the end of a zoom.
+- Captions sit at about two thirds of the way down: no sign text or face behind them.
+- Faces lit and readable, especially at sunset and night (add `F.light` near the speaker).
+- Props hiding faces, characters sunk in the floor, people standing inside walls or furniture.
+- The picture shows what the line says at the moment it is said.
+- check.sh: 1080x1920, 30 fps, under 60 s, about -14 LUFS, no black, frozen or silent stretches.

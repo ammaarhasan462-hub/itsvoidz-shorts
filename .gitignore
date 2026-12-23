@@ -1,0 +1,5 @@
+work/
+out/
+tts/
+__pycache__/
+*.so
