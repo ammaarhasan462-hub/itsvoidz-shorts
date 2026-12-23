@@ -14,3 +14,23 @@ Add a line per story after posting. Never reuse a plot, twist, main character or
 | 2026-12-23 | Count your stairs before you go to bed | block | horror | Theo's thirteen stairs become fourteen, then the neighbour has twelve |
 | 2026-12-23 | Why is there a lighthouse in the DESERT? | stick | mystery | The lamp is for a ship that sails through the sand at night; it leaves a thank-you note |
 | 2026-12-23 | In this town, the LAST car to finish wins | block | riddle | Nobody will finish a race since 1987 until gran says to swap cars |
+| 2026-12-23 | There's someone in front of you right now | stick | true fact | A figure who has watched your whole life turns out to be your own nose, which your brain edits out |
+| 2026-12-23 | Red cards were invented at a traffic light | stick | football, true story | 1966, a sent-off player and a referee don't share a language; a traffic light gives the idea for cards |
+| 2026-12-23 | This station isn't on the map | stick | horror | A night train stops nowhere; an old woman stops him giving his name, and the new station is called Margaret |
+| 2026-12-23 | Four of us went camping. Five came back. | stick | creepy | Everyone can say how they met everyone else, until they get to the narrator |
+| 2026-12-23 | The spy who forgot he was a spy | stick | comedy | Undercover in a bakery for a day, still there 12 years later; everyone else is a spy too |
+| 2026-12-23 | He sat on the bench for 412 games | stick | football, comedy | A sub comes on for nine seconds and scores with his bum while tying his laces |
+| 2026-12-23 | The best shot of his life. He can't tell anyone. | stick | golf, comedy | A hole in one while off sick; the only witness is his boss, also off sick |
+| 2026-12-23 | Nobody can divide these 17 camels | stick | riddle | Half, a third and a ninth of 17 camels, solved by borrowing one |
+| 2026-12-23 | He buys two coffees every day. He only drinks one. | stick | heartwarming | The spare is for whoever is having their worst day; years later the girl he helped does it |
+| 2026-12-23 | Something knocked. He's in space. | stick | comedy, sci-fi | First contact is an alien in a dressing gown complaining about the drums |
+| 2026-12-23 | In this town, everybody is still hiding | block | creepy | Walter has counted since 1974 for hide and seek; he finds Poppy and now she has to count |
+| 2026-12-23 | In this town, it only rains on one house | block | heartwarming | Mrs Plum raised the cloud from a puff; Gus gets a baby cloud in a jar called Kevin |
+| 2026-12-23 | In this town, the vending machine knows what you need | block | horror | It gives everyone a torch, then a note saying don't switch them on, then the sun goes out |
+| 2026-12-23 | In this town, the goalposts move | block | football, comedy | A scared goal with legs is befriended by Edie and runs to catch her shot in the final |
+| 2026-12-23 | In this town, everyone gets one do-over | block | emotional | Finn's gran used hers to pull him out of the road when he was four |
+| 2026-12-23 | In this town, gravity is closed on Sundays | block | comedy | On Monday it doesn't come back on; the office is closed for Christmas |
+| 2026-12-23 | In this town, you leave jail by solving one riddle | block | riddle, comedy | Three switches and one bulb; he solves it with heat, but it's an LED |
+| 2026-12-23 | In this town, the scarecrows face the wrong way | block | horror | They guard the field from the people; the crop is copies of the people |
+| 2026-12-23 | In this town, everyone has the same birthday | block | mystery | Otto finds the edge of the world: they are a toy town, and it's nearly Christmas morning |
+| 2026-12-23 | In this town, the swimming pool has no bottom | block | funny mystery | Dropped goggles fall out of a square hole in the sky, so Ivy jumps in |

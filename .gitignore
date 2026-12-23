@@ -3,3 +3,4 @@ out/
 tts/
 __pycache__/
 *.so
+stories/
