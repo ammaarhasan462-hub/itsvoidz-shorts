@@ -22,7 +22,7 @@ def push_main(msg):
         if not git('push','-q','origin','HEAD:main',ok=True).returncode:return
         time.sleep(5);git('pull','-q','--rebase','origin','main',ok=True)
     sys.exit('could not push main')
-def waiting(q):return [x for x in q if x['state']=='waiting']
+def waiting(q):return sorted((x for x in q if x['state']=='waiting'),key=lambda x:x['added'],reverse=True)  # newest day first
 def add(ids):
     q=load();have={x['id'] for x in q};new=[]
     for i in ids:
@@ -59,4 +59,4 @@ if __name__=='__main__':
     elif a[0]=='js':js(int(a[1]))
     elif a[0]=='mark':mark(*a[1:])
     else:
-        q=load();w=waiting(q);print(len(w),'waiting');[print(' ',x['id'],'|',x['title'],'|',x['desc'],'|',' '.join('#'+t.replace(' ','') for t in x['tags'][:2])) for x in w];print('last posted:',[ (x['id'],x.get('when')) for x in q if x['state']!='waiting'][-3:])
+        q=load();w=waiting(q);print(len(w),'waiting');[print(' ',x['added'],x['id'],'|',x['title'],'|',x['desc'],'|',' '.join('#'+t.replace(' ','') for t in x['tags'][:2])) for x in w];print('last posted:',[ (x['id'],x.get('when')) for x in q if x['state']!='waiting'][-3:])

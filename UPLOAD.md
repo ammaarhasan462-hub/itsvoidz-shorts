@@ -2,7 +2,7 @@
 
 Channel: ItsVoidz (@itsvoidzz), id UCYLJR00AZNC4i2pUU2zV4EQ. Use the built-in browser in the Claude desktop app, which is signed in to it. Other chats also upload to this channel: never edit, delete or publish a video or draft that is not in `queue.json`.
 
-1. `python3 q.py status`. Post at most 10 a day in total from this queue, oldest first.
+1. `python3 q.py status` lists what is waiting in posting order: the newest day's ten first, then older leftovers. Each day's ten fresh videos take the 12:00 to 21:00 slots. Leftovers only go in extra slots after that.
 2. Open https://studio.youtube.com/channel/UCYLJR00AZNC4i2pUU2zV4EQ/videos/short and check the channel is ItsVoidz. If it asks for a sign-in, stop and tell Ammaar.
 3. Create, Upload videos. The box contains `input[type=file][name=Filedata]`.
 4. `python3 q.py js N` prints two scripts. Run the first in the page (it loads the files from the `videos` branch), wait until `done` equals N, then run the second to hand them to the upload box.
