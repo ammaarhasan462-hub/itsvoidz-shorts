@@ -10,8 +10,8 @@ Everything is drawn, voiced and scored by code: a small 3D renderer in C, a free
 5. `python3 kit/make.py stories/X.py sheet 1` and look at `work/X_sheet.jpg`. Fix the list under "Look for" and preview again (`sheet 2 3,7` = two frames each of shots 3 and 7).
 6. `./run.sh X Y ...` renders two at a time, about 11 minutes a pair. Run at most two stories per foreground command, with the 10 minute limit in mind, or in the background while you write the next ones.
 7. `./check.sh X Y ...` then look at every `work/X_film.jpg`. To fix one shot in a finished video without redoing it: `python3 kit/make.py stories/X.py patch out/X.mp4 12,14` (only if the words, and so the timing, have not changed).
-8. `./publish.sh YYYY-MM-DD X Y ...` puts the finished videos on the `videos` branch and prints a public link for each.
-9. `out/X.json` holds the title, description, tags and length for the upload.
+8. `python3 q.py add X Y ...` puts the finished videos in the queue and pushes them (title, description and tags come from the story file). Then add a row per story to `POSTED.md` and push.
+9. `UPLOAD.md` covers putting queued videos on YouTube.
 
 ## Two styles
 - `style='stick'`: flat stickman characters in a 3D world, white captions, voice am_michael. Realistic-ish stories, football, comedy, facts with a twist. Title in normal case.
