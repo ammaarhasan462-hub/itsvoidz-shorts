@@ -199,7 +199,9 @@
   "seconds": 44.97,
   "file": "b23_presents.mp4",
   "added": "2026-12-24",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-24 22:00",
+  "youtube": "BnyCoem8v_w"
  },
  {
   "id": "s20_berry",
