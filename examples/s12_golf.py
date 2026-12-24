@@ -1,0 +1,55 @@
+from sets import *; from make import Story
+S=Story('s12_golf','The best shot of his life. He can\'t tell anyone.','stick',music='sneaky',speed=1.08,desc='A hole in one. On a Tuesday. When he was meant to be ill in bed.',tags=['golf','funny','work','plot twist','animation'])
+GO=dict(top='#ff8a3c',hat='cap',hatc='#d8262e',pants='#3a4a7a');BO=dict(top='#3f7bff',hat='comb',hair='#8a8a94',tash='#8a8a94',pants='#5a4a3a',fat=.31,tie='#c23b3b')
+def links(mood='day',seed=3):
+    w=field(mood,seed,'#5fb84a',11,11,24,grass=7000,clear=3.2);w.add(cyl(3.0,.03,'#7fd65f',GRASS,40),0,0,-7);w.add(cyl(.14,.04,'#1c2a1c',0,18),0,.0,-7);w.add(join([cyl(.03,2.5,'#f4f4f4',GLOSS,8),prism(.62,.42,.03,'#d8262e').at(RZ(-math.pi/2)@T(-2.28,.0,0))]),0,0,-7);w.add(cyl(1.3,.03,'#ecd9a0',0,24),3.4,.0,-9);w.sr=11;return w
+L=links();TR=links('day',5);TR.add(tree(np.random.default_rng(4),4.6),.62,0,-1.0)
+BU=links('day',7)
+for i in range(7):BU.add(bush(np.random.default_rng(i),.62+.1*(i%3)),-1.7+i*.58,0,-1.55-.1*(i%2))
+BALL=sphere(.12,'#ffffff',GLOSS,14)
+CLUB=join([tube((0,0,0),(0,1.15,0),.022,'#c9ced8',METAL,6),box(.24,.09,.10,'#8892a4',METAL,.02).move(.10,-.04),cyl(.032,.28,'#22252f',0,8).move(0,.88)])
+SKY=World('day',4);ground(SKY,'#5fb84a');clouds(SKY,14,60,(14,40),(-2.8,-.3))
+def club(F,x,y,z,r=0,k=1):F.add(CLUB,T(x,y,z)@RZ(r)@Sc(k))
+def g1(F):
+    k=F.at('hit');q=seg(k,-.25,.05);F.who(GO,-.25,-1.2,pose='hold',face='neutral' if k<0 else 'shock',aL=.5+1.6*q if 0 else .4,noblink=1);club(F,-.02+.5*q,.72 if q<1 else 1.5,-1.0,(-2.4+2.0*ease(seg(k,-.35,0))+2.6*ease(seg(k,.0,.25))))
+    if k<0:F.add(BALL,T(.55,.12,-.9)@Sc(.7))
+    else:F.add(BALL,T(.55+k*1.5,.12+k*9,-.9-k*24)@Sc(.7));F.puff(.55,.1,-.9,k,'#dff0c8',10,.3,.6,3,.7)
+S.shot("This man just hit the greatest golf shot in history. And he can never tell anyone.",L,(((.3,1.6,4.0),(.1,1.35,-1.4),44),((.1,1.6,3.1),(0,1.5,-1.4),43)),g1,sfx=[('hit','kick'),('history','sparkle',.6),('never','boing',.5)],hold=.15)
+def g2(F):
+    k1,k2,k3=F.at('metres'),F.at('bounce'),F.at('straight');b=F.dur*.36
+    if k2<0:p=flyto((-3.0,5.5,-22),(-1.0,.15,-9.2),clamp((k2+1.0)/1.0),2.0)
+    elif k3<.35:p=flyto((-1.0,.15,-9.2),(0,.1,-7),clamp(k2/max(.2,k2-k3+.35)),1.1)
+    else:p=(0,-.5,-7)
+    F.add(BALL,T(*p)@RX(F.t*10)@Sc(1.0));F.burst(0,.4,-7,k3-.35,36,speed=5)
+S.shot("Two hundred metres. One bounce. Straight in the hole.",L,(((1.0,2.2,-1.6),(0,1.1,-7.4),46),((.5,1.7,-3.0),(0,.8,-7.2),44)),g2,sfx=[('two','wind',.5),('bounce','thud',.7),('hole','ding'),('hole','cheer',.35)],hold=.25)
+def g3(F):
+    k=F.at('dances');h=F.at('hugs')
+    if h<-.1:F.who(GO,-.1+.25*math.sin(F.t*8)*(k>0),-.4,y=.3*abs(math.sin(F.t*8)),pose='cheer',face='scream' if k<0 else 'happy',rot=.15*math.sin(F.t*8))
+    else:F.who(GO,.16,-.55,pose='hold',face='happy',rot=-.12+.04*math.sin(F.t*6),aR=1.3,eR=.9,aL=.9)
+S.shot("He screams. He dances. He hugs a tree.",TR,(((-.1,1.8,5.6),(.15,1.5,-.6),44),((.2,1.7,4.8),(.25,1.5,-.6),44)),g3,sfx=[('screams','cheer',.5),('dances','boing',.6),('tree','thud',.6),('tree','sparkle',.4)])
+PH=join([box(.62,1.2,.06,'#1d2028',GLOSS,.06)]);PT=sign_tex([('I JUST GOT','#22252f',1),('A HOLE','#22252f',1.2),('IN ONE!!!','#d8262e',1.2)],420,560,'#ffffff',radius=20);PT2=sign_tex([('TUESDAY','#22252f',1.1),('11:02','#d8262e',1.6)],420,560,'#ffffff',radius=20)
+def phone(F,x,y,z,t,k=1,r=0):m=T(x,y,z)@RZ(r)@Sc(k);F.add(PH,m@T(0,-.6,0));F.sign(t,.56,.80,m@T(0,-.40,.05))
+def g4(F):k=F.at('stops',1);F.who(GO,-.34,-.6,pose='hold',face='happy' if k<-.1 else 'shock');phone(F,.62,1.55,-.3,PT,1.0,-.08+.02*math.sin(F.t*12)*(k<0))
+S.shot("He gets out his phone to tell the world. And then he stops.",L,(((.1,1.7,4.6),(.12,1.5,-.5),44),((.1,1.65,3.9),(.12,1.52,-.5),43)),g4,sfx=[('phone','pop'),('world','type',.5),('stops','heart')])
+S.shot("Because it's Tuesday. Eleven a.m.",L,(((0,1.6,2.9),(0,1.55,-.3),42),((0,1.6,2.0),(0,1.55,-.3),40)),lambda F:phone(F,0,1.62,-.3,PT2,1.15),sfx=[('tuesday','sting',.7),('eleven','tick')],hold=.15)
+BD=inside('indoor','#8fa4d0','#7a5a4a',6,3.6,5,6);BD.add(bed('#4d7dff',1.9,3.0),0,0,-1.6)
+def g6(F):
+    k=F.at('ill');F.who(GO,0,-1.7,y=.42,pose='hold',face='sad' if k<0 else 'sick' if 0 else 'cry',talk=True);phone(F,.60,1.75,-1.3,BLKP,.42,-.3);warm(F,.8,2.4,2.4,.4);F.stars(0) if 0 else None
+BLKP=sign_tex([('WORK','#ffffff',1.2)],420,560,'#2a8a4a',radius=20)
+S.shot("And this morning, he rang work, and said he was too ill to stand.",BD,(((-.3,1.9,3.0),(0,1.55,-1.7),44),((.1,1.8,2.2),(.05,1.6,-1.7),43)),g6,sfx=[('rang','bell',.5),('ill','groan',.8)])
+def g7(F):F.who(GO,0,-.4,pose='think' if 0 else 'idle',face='worried',look=.7 if F.at('clapping')<0 else -.7)
+S.shot("And right then, somebody starts clapping.",L,(((.2,1.6,3.6),(0,1.5,-.4),42),((0,1.6,2.8),(0,1.55,-.4),41)),g7,sfx=[('clapping-0.1','clap',.5),('clapping+0.15','clap',.5),('clapping+0.4','clap',.5),('clapping+0.65','clap',.4)],hold=.45)
+def bushes(F,y=0,face='shadow',pose='idle'):F.who(BO,.05,-1.9,y=y,pose=pose,face=face,noblink=1)
+S.shot("He turns round. There's a man in the bushes.",BU,(((.2,1.7,3.4),(0,1.2,-1.8),44),((0,1.55,2.2),(.05,1.3,-1.8),42)),lambda F:bushes(F,-.55+.12*ease(seg(F.at("there's"),0,.3)),'deadpan'),sfx=[('round','swish'),('bushes','boom',.6)],hold=.15)
+S.shot("It's his boss.",BU,(((.05,1.55,1.5),(.05,1.35,-1.8),42),((.05,1.5,.75),(.05,1.40,-1.8),38)),lambda F:bushes(F,-.36,'angry'),sfx=[('boss','sting')],hold=.5)
+def g10(F):F.who(GO,-.62,-.2,pose='idle',face='worried',look=.8,noblink=1);F.who(BO,.62,-.2,pose='idle',face='deadpan',look=-.8,noblink=1,ph=.4)
+S.shot("They stare at each other. For a very long time.",L,(((0,1.7,6.0),(0,1.4,-.2),44),((0,1.7,5.0),(0,1.45,-.2),44)),g10,sfx=[('stare','wind',.5),('very','tick'),('long','tick'),('time','tick')],hold=.6)
+def g11(F):k=F.at('club');F.who(BO,-.15,-.3,pose='hold',face='worried');club(F,.36,.62,.0,-.12,1.1);F.glow(.42,.65,.1,.5,'#ffffff',.5*(k>-.1)*max(0,1-k)) 
+S.shot("And then he notices. His boss is holding a golf club too.",L,(((-.1,1.6,3.8),(0,1.3,-.3),43),((.12,1.3,2.9),(.1,1.15,-.3),41)),g11,sfx=[('notices','ding',.6),('club','heart'),('too','boom',.6)],hold=.3)
+def g12(F):F.who(BO,0,-1.7,y=.42,pose='hold',face='cry',talk=True);phone(F,.62,1.75,-1.3,BLKP,.42,-.3);warm(F,.8,2.4,2.4,.4)
+S.shot("His boss rang in sick as well.",BD,(((-.2,1.85,2.8),(.05,1.6,-1.7),44),((.1,1.8,2.1),(.05,1.6,-1.7),43)),g12,sfx=[('rang','bell',.5),('sick','groan',.8)],hold=.15)
+def g13(F):
+    k=F.at('spoke');F.who(GO,-.62,-.2,pose='idle',face='smug' if k<0 else 'deadpan',aR=1.05+.12*math.sin(F.t*16)*(k<0),eR=.1);F.who(BO,.62,-.2,pose='idle',face='smug' if k<0 else 'deadpan',aL=1.05+.12*math.sin(F.t*16)*(k<0),eL=.1,ph=.4)
+S.shot("They shook hands. They never spoke of it again.",L,(((0,1.7,5.4),(0,1.4,-.2),44),((0,1.7,5.0),(0,1.4,-.2),44)),g13,sfx=[('shook','thud',.6),('never','tick'),('again','tick')])
+def g14(F):F.who(GO,-.60,-.4,pose='wave' if F.at('ill')<0 else 'cheer',face='happy');F.who(BO,.60,-.4,pose='hold' if F.at('ill')<0 else 'cheer',face='happy',ph=.4);F.add(BALL,T(0,.15+1.4*abs(math.sin(F.t*3)),.2)@Sc(.8));F.burst(0,2.8,-.6,F.at('ill'),40)
+S.shot("But every Tuesday, they're both very, very ill.",TR,(((-.1,1.8,6.0),(0,1.5,-.5),44),((0,1.75,5.2),(0,1.5,-.5),44)),g14,sfx=[('tuesday','pop'),('ill','kick'),('ill+0.1','cheer',.5)],hold=.8)

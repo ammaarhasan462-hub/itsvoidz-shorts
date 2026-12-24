@@ -91,6 +91,8 @@ def sfx(n):
     if n=='rain':d=4.;return nrm(bp(noise(d),900,7000)*np.minimum(1,np.minimum(tt(d)/.4,(d-tt(d))/.5)),.18)
     if n=='tick':return nrm(bp(noise(.03),2200,6000)*env(.03,.001,2),.4)
     if n=='elevator':t=tt(1.);return nrm(np.concatenate([tone(988,.45,((1,1),(2,.3)))*env(.45,.003,2.6),tone(784,.8,((1,1),(2,.3)))*env(.8,.003,2.8)]),.42)
+    if n=='clap':return nrm(sum(np.pad(bp(noise(.09),700,3800)*env(.09,.001,3),(int(o*SR),int((.05-o)*SR)))[:int(.13*SR)] for o in(0,.012,.026)),.6)
+    if n=='crack':return nrm(bp(noise(.16),500,5200)*env(.16,.001,4.5)+sweep(420,120,.16)*env(.16,.001,4),.7)
     raise KeyError('no such sound: '+n)
 _S={}
 def get(n):

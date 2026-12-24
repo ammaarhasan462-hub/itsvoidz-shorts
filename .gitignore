@@ -4,3 +4,4 @@ tts/
 __pycache__/
 *.so
 stories/
+send/
