@@ -181,7 +181,9 @@
   "seconds": 42.93,
   "file": "b24_lost.mp4",
   "added": "2026-12-24",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-24 21:00",
+  "youtube": "uMnzxYSUTuY"
  },
  {
   "id": "b23_presents",
