@@ -246,5 +246,85 @@
   "file": "s22_chicken.mp4",
   "added": "2026-12-24",
   "state": "waiting"
+ },
+ {
+  "id": "b22_returns",
+  "title": "In this town, you can return ANYTHING",
+  "desc": "Thirty days, and all you need is the receipt. Then Ravi found one with his name on it.",
+  "tags": [
+   "in this town",
+   "funny",
+   "story",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 51.8,
+  "file": "b22_returns.mp4",
+  "added": "2026-12-24",
+  "state": "waiting"
+ },
+ {
+  "id": "s23_suitcase",
+  "title": "Nobody ever picked up this suitcase",
+  "desc": "Twenty years going round the same airport. Then somebody new asks one question.",
+  "tags": [
+   "mystery",
+   "story",
+   "airport",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 58.07,
+  "file": "s23_suitcase.mp4",
+  "added": "2026-12-24",
+  "state": "waiting"
+ },
+ {
+  "id": "b23_presents",
+  "title": "Nine presents. One of them BITES.",
+  "desc": "You get one set of scales and only two goes. Can you find the biter?",
+  "tags": [
+   "riddle",
+   "christmas",
+   "in this town",
+   "puzzle",
+   "animation"
+  ],
+  "seconds": 44.97,
+  "file": "b23_presents.mp4",
+  "added": "2026-12-24",
+  "state": "waiting"
+ },
+ {
+  "id": "s24_friday",
+  "title": "A whole country DELETED Friday",
+  "desc": "He went to bed on Thursday and woke up on Saturday. The missing Friday is real: Samoa, December 2011.",
+  "tags": [
+   "facts",
+   "true story",
+   "geography",
+   "funny",
+   "animation"
+  ],
+  "seconds": 57.27,
+  "file": "s24_friday.mp4",
+  "added": "2026-12-24",
+  "state": "waiting"
+ },
+ {
+  "id": "b24_lost",
+  "title": "On Christmas Eve, everything you LOST comes back",
+  "desc": "It does not snow in this town. It rains socks. Joss is waiting for something else.",
+  "tags": [
+   "christmas",
+   "in this town",
+   "heartwarming",
+   "dog",
+   "animation"
+  ],
+  "seconds": 42.93,
+  "file": "b24_lost.mp4",
+  "added": "2026-12-24",
+  "state": "waiting"
  }
 ]
