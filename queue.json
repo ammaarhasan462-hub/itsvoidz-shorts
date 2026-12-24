@@ -166,5 +166,85 @@
   "file": "b5_slowest.mp4",
   "added": "2026-12-23",
   "state": "waiting"
+ },
+ {
+  "id": "s20_berry",
+  "title": "A strawberry got thrown out of the BERRY CLUB",
+  "desc": "The bouncer has a list. She is not on it. The banana is. This is real science.",
+  "tags": [
+   "facts",
+   "funny",
+   "science",
+   "story",
+   "animation"
+  ],
+  "seconds": 50.33,
+  "file": "s20_berry.mp4",
+  "added": "2026-12-24",
+  "state": "waiting"
+ },
+ {
+  "id": "b20_dragon",
+  "title": "In this town, sports day uses DRAGON eggs",
+  "desc": "Egg and spoon race. Do not drop it. Do not hug it. And do not be slow.",
+  "tags": [
+   "in this town",
+   "funny",
+   "sports day",
+   "dragon",
+   "animation"
+  ],
+  "seconds": 41.47,
+  "file": "b20_dragon.mp4",
+  "added": "2026-12-24",
+  "state": "waiting"
+ },
+ {
+  "id": "s21_call",
+  "title": "My phone rang at 3 a.m. It was my own number.",
+  "desc": "He picked up. The voice on the other end was his own. Watch it twice.",
+  "tags": [
+   "horror",
+   "scary story",
+   "creepy",
+   "time loop",
+   "animation"
+  ],
+  "seconds": 52.8,
+  "file": "s21_call.mp4",
+  "added": "2026-12-24",
+  "state": "waiting"
+ },
+ {
+  "id": "b21_mirror",
+  "title": "In this town, your reflection is 2 seconds late",
+  "desc": "There is only one rule. If it is ever EARLY, leave the room.",
+  "tags": [
+   "horror",
+   "in this town",
+   "scary story",
+   "mirror",
+   "animation"
+  ],
+  "seconds": 39.97,
+  "file": "b21_mirror.mp4",
+  "added": "2026-12-24",
+  "state": "waiting"
+ },
+ {
+  "id": "s22_chicken",
+  "title": "Who was inside the chicken suit?",
+  "desc": "Ten men, a dodgy pie and a mascot. The semi final nobody can explain.",
+  "tags": [
+   "football",
+   "funny",
+   "mascot",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 57.37,
+  "file": "s22_chicken.mp4",
+  "added": "2026-12-24",
+  "state": "waiting"
  }
 ]
