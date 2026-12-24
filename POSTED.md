@@ -39,3 +39,8 @@ Add a line per story after posting. Never reuse a plot, twist, main character or
 | 2026-12-24 | My phone rang at 3 a.m. It was my own number. | stick | horror | His own voice tells him to keep still; the next night he has to make the call himself |
 | 2026-12-24 | In this town, your reflection is 2 seconds late | block | horror | Nora's reflection is early one morning, looks behind her and screams, one second ago |
 | 2026-12-24 | Who was inside the chicken suit? | stick | football, comedy | The mascot scores a hat-trick, then the real mascot turns up; the head doesn't come off |
+| 2026-12-24 | In this town, you can return ANYTHING | block | comedy | Ravi finds a receipt for himself, 29 days old; Mum keeps him, then the shop recalls his model |
+| 2026-12-24 | Nobody ever picked up this suitcase | stick | mystery | Twenty years on the belt because nobody read the label; the first person who does gets to run the airport |
+| 2026-12-24 | Nine presents. One of them BITES. | block | riddle, Christmas | Find the heavier present of nine in two weighings; inside is last year's mayor, who bites |
+| 2026-12-24 | A whole country DELETED Friday | stick | true fact, comedy | Samoa skipped 30 December 2011; a made-up boy with that birthday is still nine |
+| 2026-12-24 | On Christmas Eve, everything you LOST comes back | block | heartwarming, Christmas | Socks, tempers and marbles rain down; Joss's lost dog floats down last, with the glove he went to find |
