@@ -34,3 +34,8 @@ Add a line per story after posting. Never reuse a plot, twist, main character or
 | 2026-12-23 | In this town, the scarecrows face the wrong way | block | horror | They guard the field from the people; the crop is copies of the people |
 | 2026-12-23 | In this town, everyone has the same birthday | block | mystery | Otto finds the edge of the world: they are a toy town, and it's nearly Christmas morning |
 | 2026-12-23 | In this town, the swimming pool has no bottom | block | funny mystery | Dropped goggles fall out of a square hole in the sky, so Ivy jumps in |
+| 2026-12-24 | A strawberry got thrown out of the BERRY CLUB | stick | true fact, comedy | Strawberries aren't true berries but bananas are; each dot is its own fruit, so she books a table for two hundred |
+| 2026-12-24 | In this town, sports day uses DRAGON eggs | block | sport, comedy | Slow Arlo's egg hatches, the dragon's sneeze fires him past the finish line, and it becomes the headmaster |
+| 2026-12-24 | My phone rang at 3 a.m. It was my own number. | stick | horror | His own voice tells him to keep still; the next night he has to make the call himself |
+| 2026-12-24 | In this town, your reflection is 2 seconds late | block | horror | Nora's reflection is early one morning, looks behind her and screams, one second ago |
+| 2026-12-24 | Who was inside the chicken suit? | stick | football, comedy | The mascot scores a hat-trick, then the real mascot turns up; the head doesn't come off |
