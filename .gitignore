@@ -1,6 +1,6 @@
 work/
 out/
-tts/
+tts
 __pycache__/
 *.so
 stories/
