@@ -44,3 +44,9 @@ Add a line per story after posting. Never reuse a plot, twist, main character or
 | 2026-12-24 | Nine presents. One of them BITES. | block | riddle, Christmas | Find the heavier present of nine in two weighings; inside is last year's mayor, who bites |
 | 2026-12-24 | A whole country DELETED Friday | stick | true fact, comedy | Samoa skipped 30 December 2011; a made-up boy with that birthday is still nine |
 | 2026-12-24 | On Christmas Eve, everything you LOST comes back | block | heartwarming, Christmas | Socks, tempers and marbles rain down; Joss's lost dog floats down last, with the glove he went to find |
+| 2026-12-25 | Who ate the Christmas cake? Only ONE is telling the truth | stick | riddle, comedy | Four suspects, one truth: the gardener did it, but only one slice; the detective has had icing in his moustache since the first second |
+| 2026-12-25 | In this town, the YEAR is a person | block | heartwarming, New Year | 2026 is an old man everyone wants gone; Ned claps for him, and at midnight there is a baby 2027 in a basket |
+| 2026-12-25 | One morning, a whole country swapped sides | stick | true fact, comedy | Sweden, 3 September 1967: 83 percent had voted no, and there were fewer crashes than on a normal Monday |
+| 2026-12-25 | In this town, nobody looks at the MOON | block | horror | Pip looks up, the moon blinks, he waves, the stars turn into teeth; tonight it is closer |
+| 2026-12-25 | Nobody built this snowman | stick | horror | It gets closer every day; he turns the heating up and finds the puddle inside his own hallway |
+| 2026-12-25 | He can see 5 seconds into the future. It ruined his life. | stick | comedy | He answers questions before they are asked, until he meets a woman who can see six seconds |
