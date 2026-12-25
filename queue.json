@@ -383,7 +383,9 @@
   "seconds": 53.0,
   "file": "s25_sweden.mp4",
   "added": "2026-12-25",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-25 23:00",
+  "youtube": "ZAmWlhbygVQ"
  },
  {
   "id": "b25_moon",
