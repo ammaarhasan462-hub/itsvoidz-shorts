@@ -330,5 +330,104 @@
   "file": "s24_friday.mp4",
   "added": "2026-12-24",
   "state": "waiting"
+ },
+ {
+  "id": "s29_cake",
+  "title": "Who ate the Christmas cake? Only ONE is telling the truth",
+  "desc": "Four suspects. Three liars. Solve it before the detective does, and keep an eye on everybody.",
+  "tags": [
+   "riddle",
+   "funny",
+   "puzzle",
+   "christmas",
+   "detective",
+   "animation"
+  ],
+  "seconds": 50.0,
+  "file": "s29_cake.mp4",
+  "added": "2026-12-25",
+  "state": "waiting"
+ },
+ {
+  "id": "b29_year",
+  "title": "In this town, the YEAR is a person",
+  "desc": "Everybody is counting down until he leaves. One boy sits next to him instead.",
+  "tags": [
+   "in this town",
+   "new year",
+   "heartwarming",
+   "story",
+   "animation"
+  ],
+  "seconds": 50.67,
+  "file": "b29_year.mp4",
+  "added": "2026-12-25",
+  "state": "waiting"
+ },
+ {
+  "id": "s25_sweden",
+  "title": "One morning, a whole country swapped sides",
+  "desc": "83 percent of them voted no. It happened anyway. True story: Sweden, 3 September 1967.",
+  "tags": [
+   "facts",
+   "true story",
+   "cars",
+   "history",
+   "funny",
+   "animation"
+  ],
+  "seconds": 53.0,
+  "file": "s25_sweden.mp4",
+  "added": "2026-12-25",
+  "state": "waiting"
+ },
+ {
+  "id": "b25_moon",
+  "title": "In this town, nobody looks at the MOON",
+  "desc": "Curtains shut. Hats down. Eyes on the floor. Pip looked up.",
+  "tags": [
+   "horror",
+   "in this town",
+   "scary story",
+   "moon",
+   "animation"
+  ],
+  "seconds": 42.07,
+  "file": "b25_moon.mp4",
+  "added": "2026-12-25",
+  "state": "waiting"
+ },
+ {
+  "id": "s27_snowman",
+  "title": "Nobody built this snowman",
+  "desc": "He lives alone. There are no footprints. And every morning it is a little bit closer.",
+  "tags": [
+   "horror",
+   "scary story",
+   "snowman",
+   "creepy",
+   "animation"
+  ],
+  "seconds": 46.47,
+  "file": "s27_snowman.mp4",
+  "added": "2026-12-25",
+  "state": "waiting"
+ },
+ {
+  "id": "s28_five",
+  "title": "He can see 5 seconds into the future. It ruined his life.",
+  "desc": "He laughs before the joke. He says bless you before the sneeze. Then somebody sits down at his table.",
+  "tags": [
+   "funny",
+   "story",
+   "plot twist",
+   "love story",
+   "superpower",
+   "animation"
+  ],
+  "seconds": 51.4,
+  "file": "s28_five.mp4",
+  "added": "2026-12-25",
+  "state": "waiting"
  }
 ]
