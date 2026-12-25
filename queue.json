@@ -364,7 +364,9 @@
   "seconds": 50.67,
   "file": "b29_year.mp4",
   "added": "2026-12-25",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-25 22:00",
+  "youtube": "LX-jgCOpNDw"
  },
  {
   "id": "s25_sweden",
