@@ -401,7 +401,9 @@
   "seconds": 42.07,
   "file": "b25_moon.mp4",
   "added": "2026-12-25",
-  "state": "waiting"
+  "state": "posted",
+  "when": "2026-12-25 22:52",
+  "youtube": "XTIA9qmVy88"
  },
  {
   "id": "s27_snowman",
