@@ -346,7 +346,9 @@
   "seconds": 50.0,
   "file": "s29_cake.mp4",
   "added": "2026-12-25",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-25 21:00",
+  "youtube": "4xuy5yqo22Y"
  },
  {
   "id": "b29_year",
