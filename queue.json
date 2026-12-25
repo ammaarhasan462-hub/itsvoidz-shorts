@@ -429,5 +429,71 @@
   "file": "s28_five.mp4",
   "added": "2026-12-25",
   "state": "waiting"
+ },
+ {
+  "id": "s26_hill",
+  "title": "This pitch is on a HILL. They have never lost at home.",
+  "desc": "You swap ends at half time, so it should be fair. It is not. Keep your eye on the tea van.",
+  "tags": [
+   "football",
+   "funny",
+   "story",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 48.63,
+  "file": "s26_hill.mp4",
+  "added": "2026-12-25",
+  "state": "waiting"
+ },
+ {
+  "id": "b27_dogs",
+  "title": "In this town, dogs are in charge on Wednesdays",
+  "desc": "They walk us. We fetch the ball. Then the whole town gets to vote on it.",
+  "tags": [
+   "funny",
+   "in this town",
+   "dogs",
+   "story",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 40.17,
+  "file": "b27_dogs.mp4",
+  "added": "2026-12-25",
+  "state": "waiting"
+ },
+ {
+  "id": "b28_tug",
+  "title": "In this town, we play tug of war against the FOG",
+  "desc": "130 years. The rope has never moved. So Moss follows it.",
+  "tags": [
+   "sport",
+   "in this town",
+   "mystery",
+   "funny",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 45.17,
+  "file": "b28_tug.mp4",
+  "added": "2026-12-25",
+  "state": "waiting"
+ },
+ {
+  "id": "b26_doors",
+  "title": "In this town, someone draws a new door every night",
+  "desc": "A wall round the whole town, and three hundred chalk doors. Otis spots what is missing.",
+  "tags": [
+   "mystery",
+   "in this town",
+   "story",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 43.63,
+  "file": "b26_doors.mp4",
+  "added": "2026-12-25",
+  "state": "waiting"
  }
 ]
