@@ -438,7 +438,9 @@
   "seconds": 51.4,
   "file": "s28_five.mp4",
   "added": "2026-12-25",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-26 23:00",
+  "youtube": "NAYTS1DXtj4"
  },
  {
   "id": "s26_hill",
