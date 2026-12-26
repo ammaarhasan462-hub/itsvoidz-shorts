@@ -616,5 +616,53 @@
   "file": "b31_jokes.mp4",
   "added": "2026-12-26",
   "state": "waiting"
+ },
+ {
+  "id": "b32_houses",
+  "title": "In this town, we RACE our houses",
+  "desc": "You have to be inside, and you must not spill your tea. Mabel lives in a shed.",
+  "tags": [
+   "funny",
+   "in this town",
+   "racing",
+   "sport",
+   "animation"
+  ],
+  "seconds": 40.43,
+  "file": "b32_houses.mp4",
+  "added": "2026-12-26",
+  "state": "waiting"
+ },
+ {
+  "id": "b33_colours",
+  "title": "In this town, someone is STEALING the colours",
+  "desc": "First the red went. Then the yellow. Juno stayed up all night to catch him.",
+  "tags": [
+   "mystery",
+   "in this town",
+   "story",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 40.0,
+  "file": "b33_colours.mp4",
+  "added": "2026-12-26",
+  "state": "waiting"
+ },
+ {
+  "id": "b34_sprouts",
+  "title": "In this town, the SPROUTS come back",
+  "desc": "Every Christmas, everybody hides one sprout. On Boxing Day, nine thousand of them knock on the door.",
+  "tags": [
+   "funny",
+   "in this town",
+   "christmas",
+   "boxing day",
+   "animation"
+  ],
+  "seconds": 43.27,
+  "file": "b34_sprouts.mp4",
+  "added": "2026-12-26",
+  "state": "waiting"
  }
 ]
