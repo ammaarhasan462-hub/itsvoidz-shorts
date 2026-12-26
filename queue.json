@@ -503,5 +503,54 @@
   "file": "b26_doors.mp4",
   "added": "2026-12-25",
   "state": "waiting"
+ },
+ {
+  "id": "s30_wombat",
+  "title": "This animal does SQUARE poos",
+  "desc": "Up to a hundred little cubes a night. Scientists worked out how, and it won them a real prize.",
+  "tags": [
+   "facts",
+   "funny",
+   "science",
+   "wombat",
+   "animals",
+   "true facts"
+  ],
+  "seconds": 47.6,
+  "file": "s30_wombat.mp4",
+  "added": "2026-12-26",
+  "state": "waiting"
+ },
+ {
+  "id": "b30_well",
+  "title": "In this town, we feed the WELL",
+  "desc": "Every Sunday. One sandwich. You drop it in, and you do not wait for the splash.",
+  "tags": [
+   "horror",
+   "in this town",
+   "scary story",
+   "creepy",
+   "animation"
+  ],
+  "seconds": 40.13,
+  "file": "b30_well.mp4",
+  "added": "2026-12-26",
+  "state": "waiting"
+ },
+ {
+  "id": "s31_ballboy",
+  "title": "The most expensive BALL BOY in the world",
+  "desc": "He is eleven. He has never kicked a ball. And he has won them the league.",
+  "tags": [
+   "football",
+   "funny",
+   "story",
+   "ball boy",
+   "animation"
+  ],
+  "seconds": 42.47,
+  "file": "s31_ballboy.mp4",
+  "added": "2026-12-26",
+  "state": "waiting"
  }
 ]
