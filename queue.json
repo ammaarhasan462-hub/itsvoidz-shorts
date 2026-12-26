@@ -571,7 +571,9 @@
   "seconds": 44.17,
   "file": "s32_radio.mp4",
   "added": "2026-12-26",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-26 16:00",
+  "youtube": "oBcmV7Pcp8w"
  },
  {
   "id": "s33_queue",
