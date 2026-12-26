@@ -61,3 +61,6 @@ Add a line per story after posting. Never reuse a plot, twist, main character or
 | 2026-12-26 | Nobody knows what this QUEUE is for | stick | comedy | Colin queues nine years; the man at the front only stopped to look for the glasses on his head, and everyone follows him home |
 | 2026-12-26 | 4 people. 1 torch. 17 minutes. Can you get them across? | stick | riddle | Bridge puzzle: the two slow ones cross together; the thing watching from the trees is Grandad's lost dog |
 | 2026-12-26 | In this town, you pay with JOKES | block | comedy | Barney is not funny and broke until he walks into the bank's glass door and says sorry to it; he saves the chicken joke for a yacht |
+| 2026-12-26 | In this town, we RACE our houses | block | sport, comedy | Mabel wins in a garden shed by throwing out the spade; the prize is a bigger house, so she has come last ever since |
+| 2026-12-26 | In this town, someone is STEALING the colours | block | mystery | A small grey man bottles the colours because nobody was looking at them; old black and white photos are from the last time he did it |
+| 2026-12-26 | In this town, the SPROUTS come back | block | comedy, Christmas | Nine thousand uneaten sprouts march in on Boxing Day and ask for a chair; dinner is sprouts, the king tastes one and says fair enough |
