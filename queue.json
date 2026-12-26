@@ -643,7 +643,9 @@
   "seconds": 40.43,
   "file": "b32_houses.mp4",
   "added": "2026-12-26",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-26 20:00",
+  "youtube": "G_YPpotk9Dg"
  },
  {
   "id": "b33_colours",
