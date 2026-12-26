@@ -54,3 +54,6 @@ Add a line per story after posting. Never reuse a plot, twist, main character or
 | 2026-12-25 | In this town, dogs are in charge on Wednesdays | block | comedy | Frankie's town votes to give the dogs Thursdays too; a cat asks who they think runs the other five days |
 | 2026-12-25 | In this town, we play tug of war against the FOG | block | sport, mystery, comedy | Moss follows the rope and finds it goes all the way round: the other team is their own |
 | 2026-12-25 | In this town, someone draws a new door every night | block | mystery | Otis draws the missing handle on a chalk door; behind it is a girl in another walled town, and another line starts |
+| 2026-12-26 | This animal does SQUARE poos | stick | true fact, comedy | Wombats make cubes because strips of the gut are stiff and strips are stretchy; never roll a dice with no numbers on it |
+| 2026-12-26 | In this town, we feed the WELL | block | horror | Hazel eats the well's Sunday sandwich; wet footprints come in to the fridge and none go out |
+| 2026-12-26 | The most expensive BALL BOY in the world | stick | football, comedy | Kit is fast when his team loses and slow when they win; his old team signs his little sister, who sits on the ball |
