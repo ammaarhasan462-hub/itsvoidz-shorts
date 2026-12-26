@@ -625,7 +625,9 @@
   "seconds": 46.8,
   "file": "b31_jokes.mp4",
   "added": "2026-12-26",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-26 19:00",
+  "youtube": "5LkfPdW6Sjk"
  },
  {
   "id": "b32_houses",
