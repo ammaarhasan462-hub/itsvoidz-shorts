@@ -57,3 +57,7 @@ Add a line per story after posting. Never reuse a plot, twist, main character or
 | 2026-12-26 | This animal does SQUARE poos | stick | true fact, comedy | Wombats make cubes because strips of the gut are stiff and strips are stretchy; never roll a dice with no numbers on it |
 | 2026-12-26 | In this town, we feed the WELL | block | horror | Hazel eats the well's Sunday sandwich; wet footprints come in to the fridge and none go out |
 | 2026-12-26 | The most expensive BALL BOY in the world | stick | football, comedy | Kit is fast when his team loses and slow when they win; his old team signs his little sister, who sits on the ball |
+| 2026-12-26 | The traffic report was about ME | stick | horror | The radio warns trucker Ray about a woman in a yellow coat; he turns it off and the voice carries on from the passenger seat |
+| 2026-12-26 | Nobody knows what this QUEUE is for | stick | comedy | Colin queues nine years; the man at the front only stopped to look for the glasses on his head, and everyone follows him home |
+| 2026-12-26 | 4 people. 1 torch. 17 minutes. Can you get them across? | stick | riddle | Bridge puzzle: the two slow ones cross together; the thing watching from the trees is Grandad's lost dog |
+| 2026-12-26 | In this town, you pay with JOKES | block | comedy | Barney is not funny and broke until he walks into the bank's glass door and says sorry to it; he saves the chicken joke for a yacht |
