@@ -535,7 +535,9 @@
   "seconds": 40.13,
   "file": "b30_well.mp4",
   "added": "2026-12-26",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-26 14:00",
+  "youtube": "PmFUty1l5EU"
  },
  {
   "id": "s31_ballboy",
