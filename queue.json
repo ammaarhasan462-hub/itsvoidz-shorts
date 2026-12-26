@@ -589,7 +589,9 @@
   "seconds": 49.07,
   "file": "s33_queue.mp4",
   "added": "2026-12-26",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-26 17:00",
+  "youtube": "FjHTSWPaUKM"
  },
  {
   "id": "s34_bridge",
