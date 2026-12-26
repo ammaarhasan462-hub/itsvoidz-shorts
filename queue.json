@@ -553,7 +553,9 @@
   "seconds": 42.47,
   "file": "s31_ballboy.mp4",
   "added": "2026-12-26",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-26 15:00",
+  "youtube": "bTG5J5TngGc"
  },
  {
   "id": "s32_radio",
