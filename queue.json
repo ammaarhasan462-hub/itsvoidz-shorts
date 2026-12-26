@@ -661,7 +661,9 @@
   "seconds": 40.0,
   "file": "b33_colours.mp4",
   "added": "2026-12-26",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-26 21:00",
+  "youtube": "KvlaEPNs6nA"
  },
  {
   "id": "b34_sprouts",
