@@ -607,7 +607,9 @@
   "seconds": 50.47,
   "file": "s34_bridge.mp4",
   "added": "2026-12-26",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-26 18:00",
+  "youtube": "aHXJjihFLK4"
  },
  {
   "id": "b31_jokes",
