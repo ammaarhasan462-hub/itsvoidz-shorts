@@ -419,7 +419,9 @@
   "seconds": 46.47,
   "file": "s27_snowman.mp4",
   "added": "2026-12-25",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-26 22:00",
+  "youtube": "51GnFZvkgMc"
  },
  {
   "id": "s28_five",
