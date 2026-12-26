@@ -552,5 +552,69 @@
   "file": "s31_ballboy.mp4",
   "added": "2026-12-26",
   "state": "waiting"
+ },
+ {
+  "id": "s32_radio",
+  "title": "The traffic report was about ME",
+  "desc": "Two in the morning. One truck on the road. And the radio knows his name.",
+  "tags": [
+   "horror",
+   "scary story",
+   "creepy",
+   "night drive",
+   "animation"
+  ],
+  "seconds": 44.17,
+  "file": "s32_radio.mp4",
+  "added": "2026-12-26",
+  "state": "waiting"
+ },
+ {
+  "id": "s33_queue",
+  "title": "Nobody knows what this QUEUE is for",
+  "desc": "Four miles long. Nine years. Then one morning Colin could finally see the front.",
+  "tags": [
+   "funny",
+   "story",
+   "comedy",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 49.07,
+  "file": "s33_queue.mp4",
+  "added": "2026-12-26",
+  "state": "waiting"
+ },
+ {
+  "id": "s34_bridge",
+  "title": "4 people. 1 torch. 17 minutes. Can you get them across?",
+  "desc": "Only two at a time, and nobody crosses without the torch. Pause it before the answer.",
+  "tags": [
+   "riddle",
+   "puzzle",
+   "brain teaser",
+   "can you solve it",
+   "animation"
+  ],
+  "seconds": 50.47,
+  "file": "s34_bridge.mp4",
+  "added": "2026-12-26",
+  "state": "waiting"
+ },
+ {
+  "id": "b31_jokes",
+  "title": "In this town, you pay with JOKES",
+  "desc": "A loaf of bread is one knock knock. And Barney has never been funny in his life.",
+  "tags": [
+   "funny",
+   "in this town",
+   "comedy",
+   "story",
+   "animation"
+  ],
+  "seconds": 46.8,
+  "file": "b31_jokes.mp4",
+  "added": "2026-12-26",
+  "state": "waiting"
  }
 ]
