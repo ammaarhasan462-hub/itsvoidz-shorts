@@ -705,5 +705,85 @@
   "state": "posted",
   "when": "2026-12-27 00:38",
   "youtube": "KHL5KrEDF00"
+ },
+ {
+  "id": "s35_flag",
+  "title": "This linesman has NEVER raised his flag",
+  "desc": "22 years. Not one flag. Then the cup final comes along, and everybody finds out why.",
+  "tags": [
+   "football",
+   "funny",
+   "linesman",
+   "story",
+   "animation"
+  ],
+  "seconds": 51.6,
+  "file": "s35_flag.mp4",
+  "added": "2026-12-27",
+  "state": "waiting"
+ },
+ {
+  "id": "s36_lift",
+  "title": "This lift says there are TWO people. I am alone.",
+  "desc": "The little screen counts everybody inside. It has never been wrong. Watch the number at the end.",
+  "tags": [
+   "horror",
+   "scary story",
+   "lift",
+   "creepy",
+   "animation"
+  ],
+  "seconds": 44.33,
+  "file": "s36_lift.mp4",
+  "added": "2026-12-27",
+  "state": "waiting"
+ },
+ {
+  "id": "s37_venus",
+  "title": "On this planet, a DAY is longer than a YEAR",
+  "desc": "Work one day, get a whole year off. Gary should have read the small print. The space part is real.",
+  "tags": [
+   "facts",
+   "funny",
+   "space",
+   "venus",
+   "animation"
+  ],
+  "seconds": 45.07,
+  "file": "s37_venus.mp4",
+  "added": "2026-12-27",
+  "state": "waiting"
+ },
+ {
+  "id": "s38_chess",
+  "title": "This statue plays CHESS. And it is winning.",
+  "desc": "Every morning, one piece has moved. So the street sweeper stays up all night to find out who is doing it.",
+  "tags": [
+   "mystery",
+   "story",
+   "chess",
+   "heartwarming",
+   "animation"
+  ],
+  "seconds": 50.2,
+  "file": "s38_chess.mp4",
+  "added": "2026-12-27",
+  "state": "waiting"
+ },
+ {
+  "id": "b35_lights",
+  "title": "In this town, the street lights go out ONE BY ONE",
+  "desc": "Every night at nine. Be inside before it gets to yours. Bram stayed out to see why.",
+  "tags": [
+   "horror",
+   "in this town",
+   "scary story",
+   "creepy",
+   "animation"
+  ],
+  "seconds": 44.4,
+  "file": "b35_lights.mp4",
+  "added": "2026-12-27",
+  "state": "waiting"
  }
 ]
