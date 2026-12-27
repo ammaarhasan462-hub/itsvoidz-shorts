@@ -64,3 +64,4 @@ Add a line per story after posting. Never reuse a plot, twist, main character or
 | 2026-12-26 | In this town, we RACE our houses | block | sport, comedy | Mabel wins in a garden shed by throwing out the spade; the prize is a bigger house, so she has come last ever since |
 | 2026-12-26 | In this town, someone is STEALING the colours | block | mystery | A small grey man bottles the colours because nobody was looking at them; old black and white photos are from the last time he did it |
 | 2026-12-26 | In this town, the SPROUTS come back | block | comedy, Christmas | Nine thousand uneaten sprouts march in on Boxing Day and ask for a chair; dinner is sprouts, the king tastes one and says fair enough |
+| 2026-12-27 | HR called my cat in for a meeting | brainrot | comedy, meme | Kevin the cat answers HR only in "bing bong"; he has never worked there but was employee of the month four times. Creatures: Staplerino Flamingino, Printerello Walrusello |

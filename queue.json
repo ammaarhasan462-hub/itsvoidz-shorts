@@ -688,5 +688,20 @@
   "state": "posted",
   "when": "2026-12-26 13:13",
   "youtube": "5HqVfkNSCq8"
+ },
+ {
+  "id": "brainrot_hr",
+  "title": "HR called my cat in for a meeting",
+  "desc": "His name is Kevin. There have been complaints.",
+  "tags": [
+   "brainrot",
+   "cat",
+   "funny",
+   "meme"
+  ],
+  "seconds": 23.07,
+  "file": "brainrot_hr.mp4",
+  "added": "2026-12-27",
+  "state": "waiting"
  }
 ]
