@@ -785,5 +785,85 @@
   "file": "b35_lights.mp4",
   "added": "2026-12-27",
   "state": "waiting"
+ },
+ {
+  "id": "s39_snail",
+  "title": "Can this SNAIL get out before New Year?",
+  "desc": "Ten metre well. Up three every day, back down two every night. Most people get this one wrong.",
+  "tags": [
+   "riddle",
+   "puzzle",
+   "new year",
+   "funny",
+   "animation"
+  ],
+  "seconds": 44.57,
+  "file": "s39_snail.mp4",
+  "added": "2026-12-27",
+  "state": "waiting"
+ },
+ {
+  "id": "b36_wishes",
+  "title": "In this town, wishes come true LITERALLY",
+  "desc": "Be careful what you say to the fountain. It does exactly that, and nothing else.",
+  "tags": [
+   "funny",
+   "in this town",
+   "comedy",
+   "story",
+   "animation"
+  ],
+  "seconds": 41.07,
+  "file": "b36_wishes.mp4",
+  "added": "2026-12-27",
+  "state": "waiting"
+ },
+ {
+  "id": "b37_resolutions",
+  "title": "Break your New Year's resolution and it comes to GET you",
+  "desc": "In this town, a promise does not go away. Some of them wait a very long time.",
+  "tags": [
+   "new year",
+   "in this town",
+   "funny",
+   "heartwarming",
+   "animation"
+  ],
+  "seconds": 41.73,
+  "file": "b37_resolutions.mp4",
+  "added": "2026-12-27",
+  "state": "waiting"
+ },
+ {
+  "id": "b38_train",
+  "title": "In this town, we all wave at an EMPTY train",
+  "desc": "Three o'clock, every day. Nobody is ever on it. Then Dot gets on.",
+  "tags": [
+   "mystery",
+   "in this town",
+   "creepy",
+   "story",
+   "animation"
+  ],
+  "seconds": 41.07,
+  "file": "b38_train.mp4",
+  "added": "2026-12-27",
+  "state": "waiting"
+ },
+ {
+  "id": "b39_nice",
+  "title": "In this town, boxers fight with COMPLIMENTS",
+  "desc": "No punching. You say something nice, and if they cry, you win. Albie has never won.",
+  "tags": [
+   "funny",
+   "boxing",
+   "in this town",
+   "sport",
+   "animation"
+  ],
+  "seconds": 42.07,
+  "file": "b39_nice.mp4",
+  "added": "2026-12-27",
+  "state": "waiting"
  }
 ]
