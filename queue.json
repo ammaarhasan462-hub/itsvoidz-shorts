@@ -1038,7 +1038,9 @@
   "seconds": 40.07,
   "file": "b44_volcano.mp4",
   "added": "2026-12-28",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-28 21:00",
+  "youtube": "_IEZJNcknwk"
  },
  {
   "id": "s45_loop",
