@@ -79,3 +79,6 @@ Add a line per story after posting. Never reuse a plot, twist, main character or
 | 2026-12-28 | He kicks EVERY ball out of the stadium. On purpose. | stick | football, heartwarming | 412 balls over the roof, all for the kids behind the wall who only had a tin can; the new striker is one of them |
 | 2026-12-28 | In this town, the bowling PINS bowl back | block | sport, comedy | Pin captain Keith gets a strike except for Gran, who throws the ball back; then a giant up above says my go |
 | 2026-12-28 | In this town, the school photo has one EXTRA kid | block | horror | The boy moves one row nearer each generation; Suki ends up in the photo in his place, two rows from the front |
+| 2026-12-28 | This thief only steals LEFT shoes | stick | mystery, comedy | A second thief next town takes only right shoes; they are twins who split a shoe shop down the middle, and the detective ends up in one sock |
+| 2026-12-28 | 3 crates. Every label is WRONG. Which one do you open? | stick | riddle, comedy | Cats, tigers and both: Priya reaches into "both" and solves all three; then a crate marked definitely not a bear turns up |
+| 2026-12-28 | You can see TOMORROW from this island | stick | true fact, New Year, comedy | The Diomede Islands are under three miles and 21 hours apart; Magnus watches New Year arrive over there, and when it reaches him it is a bit used |
