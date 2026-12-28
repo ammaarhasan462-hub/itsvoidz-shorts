@@ -977,5 +977,53 @@
   "file": "s44_tomorrow.mp4",
   "added": "2026-12-28",
   "state": "waiting"
+ },
+ {
+  "id": "b42_mayor",
+  "title": "In this town, everyone gets to be MAYOR for one day",
+  "desc": "One day each. One new law each. And nobody has ever got rid of an old one. Today it is Cleo.",
+  "tags": [
+   "funny",
+   "in this town",
+   "comedy",
+   "story",
+   "animation"
+  ],
+  "seconds": 42.87,
+  "file": "b42_mayor.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
+ },
+ {
+  "id": "b43_post",
+  "title": "In this town, the post is always 50 YEARS late",
+  "desc": "Every day there is a letter for old Mr Finch. Always the same handwriting. Then one comes for the girl who delivers them.",
+  "tags": [
+   "heartwarming",
+   "in this town",
+   "sad story",
+   "story",
+   "animation"
+  ],
+  "seconds": 41.03,
+  "file": "b43_post.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
+ },
+ {
+  "id": "b44_volcano",
+  "title": "In this town, we read the VOLCANO a bedtime story",
+  "desc": "Every night, one of us has to climb up and read to it. Tonight there are no books left.",
+  "tags": [
+   "funny",
+   "in this town",
+   "story",
+   "volcano",
+   "animation"
+  ],
+  "seconds": 40.07,
+  "file": "b44_volcano.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
  }
 ]
