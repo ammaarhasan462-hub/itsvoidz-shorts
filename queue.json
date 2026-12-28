@@ -966,7 +966,9 @@
   "seconds": 51.83,
   "file": "s43_crates.mp4",
   "added": "2026-12-28",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-28 17:00",
+  "youtube": "lWw3Gkm1XwA"
  },
  {
   "id": "s44_tomorrow",
