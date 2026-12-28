@@ -1031,5 +1031,21 @@
   "file": "b44_volcano.mp4",
   "added": "2026-12-28",
   "state": "waiting"
+ },
+ {
+  "id": "s45_loop",
+  "title": "He has fought the same DEMON 1,000 times",
+  "desc": "Every time he loses, the bell rings and the night starts again. Then the demon says something it should not know.",
+  "tags": [
+   "anime",
+   "animation",
+   "story",
+   "demon",
+   "plot twist"
+  ],
+  "seconds": 41.5,
+  "file": "s45_loop.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
  }
 ]
