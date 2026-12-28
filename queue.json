@@ -1130,7 +1130,9 @@
   "seconds": 38.57,
   "file": "a4_level.mp4",
   "added": "2026-12-28",
-  "state": "waiting"
+  "state": "posted",
+  "when": "2026-12-28 14:31",
+  "youtube": "xMaDpkBMczw"
  },
  {
   "id": "a5_mask",
