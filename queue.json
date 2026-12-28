@@ -1221,5 +1221,56 @@
   "first": "2026-12-29",
   "when": "2026-12-29 12:00",
   "youtube": "osmCr4CbZuI"
+ },
+ {
+  "id": "a7_npc",
+  "title": "I'm the FIRST villager every hero meets",
+  "desc": "I give them a wooden sword. They smash my pots. Every single time. Then the Demon King came.",
+  "tags": [
+   "anime",
+   "isekai",
+   "roblox story",
+   "funny",
+   "storytime"
+  ],
+  "seconds": 64.47,
+  "file": "a7_npc.mp4",
+  "added": "2026-12-28",
+  "state": "waiting",
+  "first": "2026-12-29"
+ },
+ {
+  "id": "a5_sword",
+  "title": "Every time I draw this sword, I FORGET something",
+  "desc": "It has never lost a fight. But it always takes something. Read what is written on the last page.",
+  "tags": [
+   "anime",
+   "roblox story",
+   "cursed sword",
+   "animation",
+   "storytime"
+  ],
+  "seconds": 71.3,
+  "file": "a5_sword.mp4",
+  "added": "2026-12-28",
+  "state": "waiting",
+  "first": "2026-12-29"
+ },
+ {
+  "id": "a6_candle",
+  "title": "Every candle in this cave is somebody's LIFE",
+  "desc": "I followed a cat into a cave I was never supposed to find. Then I saw the smallest candle.",
+  "tags": [
+   "anime",
+   "roblox story",
+   "animation",
+   "storytime",
+   "sad story"
+  ],
+  "seconds": 81.67,
+  "file": "a6_candle.mp4",
+  "added": "2026-12-28",
+  "state": "waiting",
+  "first": "2026-12-29"
  }
 ]
