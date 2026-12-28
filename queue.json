@@ -984,7 +984,9 @@
   "seconds": 50.1,
   "file": "s44_tomorrow.mp4",
   "added": "2026-12-28",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-28 18:00",
+  "youtube": "8Z3xdbstBp4"
  },
  {
   "id": "b42_mayor",
