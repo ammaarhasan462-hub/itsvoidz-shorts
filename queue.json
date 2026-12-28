@@ -1204,8 +1204,10 @@
   "seconds": 73.0,
   "file": "a4_taro.mp4",
   "added": "2026-12-28",
-  "state": "waiting",
-  "first": "2026-12-29"
+  "state": "scheduled",
+  "first": "2026-12-29",
+  "when": "2026-12-29 16:00",
+  "youtube": "hTo7POdwSAk"
  },
  {
   "id": "a1_bell",
