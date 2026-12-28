@@ -1076,7 +1076,9 @@
   "seconds": 40.23,
   "file": "a1_glow.mp4",
   "added": "2026-12-28",
-  "state": "waiting"
+  "state": "posted",
+  "when": "2026-12-28 14:30",
+  "youtube": "fSEKLBdxk5o"
  },
  {
   "id": "a2_bikes",
