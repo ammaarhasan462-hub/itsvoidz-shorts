@@ -880,7 +880,9 @@
   "seconds": 42.73,
   "file": "s40_notes.mp4",
   "added": "2026-12-28",
-  "state": "waiting"
+  "state": "posted",
+  "when": "2026-12-28 13:55",
+  "youtube": "_VUN8urWN74"
  },
  {
   "id": "s41_wall",
