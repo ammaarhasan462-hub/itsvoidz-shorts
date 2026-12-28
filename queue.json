@@ -1020,7 +1020,9 @@
   "seconds": 41.03,
   "file": "b43_post.mp4",
   "added": "2026-12-28",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-28 20:00",
+  "youtube": "hPwuduhTu8c"
  },
  {
   "id": "b44_volcano",
