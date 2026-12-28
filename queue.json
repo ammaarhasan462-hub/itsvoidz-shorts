@@ -720,7 +720,9 @@
   "seconds": 51.6,
   "file": "s35_flag.mp4",
   "added": "2026-12-27",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-28 23:00",
+  "youtube": "QkF9jqMwdGA"
  },
  {
   "id": "s36_lift",
