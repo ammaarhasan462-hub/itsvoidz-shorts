@@ -190,6 +190,17 @@ def paint_face(c,f,u,ink=(.09,.08,.1),dots=False,look=0,t=0):
             c.save();c.translate(sx*ex,ey);c.scale(u*.17,u*(.24 if f!='shadowhappy' else .13));c.arc(0,0,1,0,TAU);c.restore();c.fill()
         if f=='shadowhappy':c.set_line_width(lw*1.1);c.arc(0,u*.2,u*.32,.15*math.pi,.85*math.pi);c.stroke()
         if op:c.save();c.translate(0,u*.46);c.scale(u*.15,u*.12);c.arc(0,0,1,0,TAU);c.restore();c.fill()
+    elif f=='cold':
+        for sx in(-1,1):
+            c.save();c.rectangle(sx*ex-u*.3,ey-u*.06,u*.6,u*.5);c.clip();_eye(c,sx*ex,ey,u*.20,u*.25,look*.5,0,pr=.62,ink=ink);c.restore();line((sx*(ex+u*.24),ey-u*.10),(sx*(ex-u*.21),ey-u*.04),w=1.5)
+        mouth(.13,.08,.46) if op else line((-u*.13,u*.46),(u*.13,u*.46),w=.9)
+    elif f=='demon':
+        for sx in(-1,1):
+            c.move_to(sx*(ex+u*.26),ey-u*.24);c.line_to(sx*(ex-u*.24),ey+u*.02);c.curve_to(sx*(ex-u*.1),ey+u*.24,sx*(ex+u*.2),ey+u*.2,sx*(ex+u*.26),ey-u*.24);c.close_path();c.set_source_rgb(1,.82,.12);c.fill_preserve();I();c.set_line_width(lw*.8);c.stroke();c.save();c.translate(sx*ex,ey+u*.04);c.scale(u*.04,u*.12);c.arc(0,0,1,0,TAU);c.restore();c.set_source_rgb(.6,0,.05);c.fill()
+        if op:mouth(.34,.20,.46,False)
+        else:grin(.40,.28,.22)
+        c.set_source_rgb(1,1,1)
+        for sx in(-1,1):c.move_to(sx*u*.27,u*.31);c.line_to(sx*u*.15,u*.33);c.line_to(sx*u*.20,u*.52);c.close_path();c.fill()
     elif f=='blank':pass
 FT={}
 def face_tex(f):
@@ -336,6 +347,17 @@ def block_parts(sp):
         A(box(.87,.24,.80,hair,g,.10).move(0,.58,-.01));A(box(.86,.52,.24,hair,g,.09).move(0,.26,-.30))
     if hat=='spiky':
         for x,z,a in((-.28,.12,.45),(-.02,.2,.1),(.25,.12,-.4),(-.16,-.14,.25),(.16,-.12,-.25)):H_.append(cone(.17,.34,hair,g,6).at(T(x,.74,z)@RZ(a)@RX(.18)))
+    if hat in('messy','messylong'):
+        A(box(.88,.26,.82,hair,g,.11).move(0,.55,-.01));A(box(.88,.50,.26,hair,g,.09).move(0,.24,-.30));q=random.Random(sp.get('hs',4))
+        for x,z,a,b in((-.34,.18,.75,.2),(-.18,.26,.35,.5),(.02,.24,-.05,.55),(.22,.24,-.45,.45),(.36,.12,-.85,.15),(-.38,-.12,.95,-.2),(-.14,-.05,.3,-.1),(.12,-.08,-.25,-.15),(.38,-.16,-.95,-.25),(-.22,-.30,.5,-.8),(.05,-.34,0,-.9),(.26,-.30,-.5,-.8)):H_.append(cone(.17,q.uniform(.34,.50),hair if q.random()<.75 else shade(hair,1.25),g,5).at(T(x,.70,z)@RZ(a)@RX(b)))
+        for x,l,a in((-.36,.40,.12),(-.22,.27,-.18),(-.08,.32,.16),(.07,.24,-.14),(.21,.31,.2),(.36,.40,-.12)):H_.append(cone(.115,l,hair if q.random()<.7 else shade(hair,1.2),g,5).at(T(x,.76,.37)@RZ(a)@RX(math.pi-.08)))
+        for sx in(-1,1):H_.append(cone(.13,.42,hair,g,5).at(T(sx*.42,.66,.10)@RZ(-sx*.10)@RX(math.pi)))
+    if hat=='messylong':
+        for sx in(-1,1):H_.append(cone(.17,.95,hair,g,6).at(T(sx*.40,.55,-.05)@RZ(sx*.10)@RX(math.pi)))
+        for x in(-.24,0,.24):H_.append(cone(.19,1.15,hair,g,6).at(T(x,.55,-.34)@RX(math.pi+.06)))
+        if sp.get('streak'):H_.append(cone(.10,.44,sp['streak'],g,5).at(T(.19,.78,.41)@RZ(.16)@RX(math.pi-.05)))
+    if sp.get('horns'):
+        for sx in(-1,1):A(tube((sx*.24,.62,.36),(sx*.44,.98,.46),.11,sp['horns'],g,8,.085));A(tube((sx*.44,.98,.46),(sx*.38,1.46,.40),.085,sp['horns'],g,8,.012))
     if hat=='side':A(box(.5,.2,.16,hair,g,.07).at(T(-.12,.56,.36)@RZ(.16)))
     if hat=='bun':A(sphere(.2,hair,g,12).move(0,.96,-.06))
     if hat=='long':[A(box(.16,.66,.5,hair,g,.07).move(sx*.40,-.02,-.10)) for sx in(-1,1)]
@@ -353,6 +375,8 @@ def block_parts(sp):
     if sp.get('beard'):A(box(.60,.22,.10,sp['beard'],g,.05).move(0,-.06,.36))
     if sp.get('tash'):A(box(.34,.07,.06,sp['tash'],g,.03).move(0,.185,.39))
     if sp.get('scarf'):torso=torso+box(.60,.16,.52,sp['scarf'],g,.06).move(0,1.08)+box(.14,.4,.06,sp['scarf'],g,.02).move(.16,.76,.24)
+    if sp.get('coat'):
+        cc=sp['coat'];torso=torso+join([box(.80,.92,.10,cc,g,.04).move(0,.20,-.25)]+[box(.24,.92,.09,cc,g,.03).move(sx*.29,.20,.23) for sx in(-1,1)]+[box(.09,.92,.52,cc,g,.03).move(sx*.385,.20,-.01) for sx in(-1,1)]+([box(.05,.92,.10,sp['trim'],g,.01).move(sx*.17,.20,.235) for sx in(-1,1)]+[box(.82,.07,.12,sp['trim'],g,.01).move(0,.20,-.25)] if sp.get('trim') else[]))
     b=None
     if sp.get('badge'):
         im=text_img(str(sp['badge']),150,sp.get('badgec','#ffffff'),stroke=0);q=Image.new('RGBA',(200,200),(0,0,0,0));im.thumbnail((196,196));q.paste(im,((200-im.width)//2,(200-im.height)//2),im);b=Texture(np.array(q))

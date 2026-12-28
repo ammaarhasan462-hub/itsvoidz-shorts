@@ -1061,5 +1061,85 @@
   "file": "s45_loop.mp4",
   "added": "2026-12-28",
   "state": "waiting"
+ },
+ {
+  "id": "a1_glow",
+  "title": "My sword NEVER glows. Then a demon told me why.",
+  "desc": "Every hunter in the squad has a glowing sword. Mine has never lit up once. Watch the swords, not the demon.",
+  "tags": [
+   "anime",
+   "story",
+   "demon",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 40.23,
+  "file": "a1_glow.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
+ },
+ {
+  "id": "a2_bikes",
+  "title": "There are FOUR of us. So why are there five bikes?",
+  "desc": "Summer, 1986. Nobody remembers the fifth bike. Then the walkie talkie switches itself on. Count them again at the end.",
+  "tags": [
+   "scary story",
+   "mystery",
+   "80s",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 41.07,
+  "file": "a2_bikes.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
+ },
+ {
+  "id": "a3_giants",
+  "title": "Giants have surrounded our wall for 100 YEARS",
+  "desc": "We thought they were keeping us in. Then I climbed over and saw which way they were facing.",
+  "tags": [
+   "anime",
+   "story",
+   "giant",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 39.5,
+  "file": "a3_giants.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
+ },
+ {
+  "id": "a4_level",
+  "title": "My gran is LEVEL 1. Then the gate opened.",
+  "desc": "Everybody has a number over their head. Gran always wears a hat. Look closely at my number at the end.",
+  "tags": [
+   "anime",
+   "funny",
+   "story",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 38.57,
+  "file": "a4_level.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
+ },
+ {
+  "id": "a5_mask",
+  "title": "I trained 10 YEARS to beat the man in the mask",
+  "desc": "He beat my dad in front of the whole village. So I spent ten years getting ready. Then the mask came off.",
+  "tags": [
+   "anime",
+   "revenge",
+   "story",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 38.9,
+  "file": "a5_mask.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
  }
 ]

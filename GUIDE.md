@@ -47,6 +47,7 @@ F.add(mesh,T(x,y,z)@RY(a)@Sc(k)) F.sign F.glow F.light F.burst F.puff F.stars F.
 - Poses: idle walk run wave point pointside(block) pointup hips shrug cheer scared think cross(stick) hold sit drive dive(stick) save(stick) kick ready(stick) sleep type press(stick) laugh(stick) float(block) sad(block) sneak(block).
 - Hats, stick: cap beanie hard police top captain mask spiky bun hairlong comb headset crown. Block: short spiky bun long side cap beanie police top hard crown headset bald.
 - Start stories with `from sets import *` (it includes everything in props): ready-made places `townset square city field stadium inside`, helpers `crowd(F) floods(F) warm(F) fire(F,x,y,z) steam(F,x,y,z) local_rain cloudman panel(F,tex,w,h,x,y,z,q) pop(k) flyto(a,b,q,arc) mug(colour)`. See `kit/sets.py`.
+- Anime-style block stories: start with `from anime import *` (includes everything in sets): `village dojo torii lans aura slash SW['blue']`, hats `messy messylong`, spec keys `coat trim horns`, faces `cold demon`. Characters, powers and plots must be original, never lookalikes from a real show. See `kit/anime.py`.
 - Framing: the picture is about 0.45 x distance wide at fov 44. Two people at x=+-.6 need the camera 5.5 away, three at +-.95 need 6.5, four or five need 7.5.
 - Light: keep a front `F.light` near a stickman at .8 or less, or the white face washes out.
 - Props are in `kit/props.py`, sounds in `kit/audio.py` (`sfx`), and both are easy to add to.
