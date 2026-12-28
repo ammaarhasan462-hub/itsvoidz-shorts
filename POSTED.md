@@ -85,3 +85,4 @@ Add a line per story after posting. Never reuse a plot, twist, main character or
 | 2026-12-28 | In this town, everyone gets to be MAYOR for one day | block | comedy | No walking, sandwich hats, salute the ducks; Cleo bans laws and it is so boring that everyone starts again, then a duck is mayor |
 | 2026-12-28 | In this town, the post is always 50 YEARS late | block | heartwarming | Mr Finch's wife wrote him a letter for every day he would be alone; one comes for post girl Wren asking her to stay for tea |
 | 2026-12-28 | In this town, we read the VOLCANO a bedtime story | block | comedy | With no books left, Juno reads it washing machine instructions; now it wants to know about the tumble dryer |
+| 2026-12-28 | He has fought the same DEMON 1,000 times | stick | anime style, original | Each loss rings a bell and restarts the night; the demon remembers too, they make peace on fight 1,000, then something huge is behind the bell |
