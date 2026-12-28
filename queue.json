@@ -1166,8 +1166,10 @@
   "seconds": 74.27,
   "file": "a2_loop.mp4",
   "added": "2026-12-28",
-  "state": "waiting",
-  "first": "2026-12-29"
+  "state": "scheduled",
+  "first": "2026-12-29",
+  "when": "2026-12-29 15:00",
+  "youtube": "HiJpDMcif94"
  },
  {
   "id": "a3_benkei",
