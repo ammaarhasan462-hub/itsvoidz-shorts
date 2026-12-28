@@ -60,3 +60,12 @@ F.add(mesh,T(x,y,z)@RY(a)@Sc(k)) F.sign F.glow F.light F.burst F.puff F.stars F.
 - Props hiding faces, characters sunk in the floor, people standing inside walls or furniture.
 - The picture shows what the line says at the moment it is said.
 - check.sh: 1080x1920, 30 fps, under 60 s, about -14 LUFS, no black, frozen or silent stretches.
+
+## Longer anime style (the `saga/` folder, added 28 Dec 2026)
+A second, separate copy of the kit for 60 to 90 second anime stories like the two TikToks Ammaar sent. It does not touch `kit/`, and its spec keys (`coat trim horns`) mean different things, so do not mix the two.
+- `from anime import *` then `S=Story(id,title,'block',voice='am_eric',music=[(shot number,'koto|epic|tender|none'),...])`. He picked the am_eric voice from samples. Build with `python3 saga/make.py stories/X.py sheet 1` and `render out/X.mp4`. Start from `saga/examples/`.
+- People: `eyes=` gives anime eyes, `wig=` messy wild short2 longa longb pony bob topknot, `robe= coat= cape= horns=2 hood= mark=`. Poses: guard raise slash draw kneel bow. `sw(F,SPEC,x,z,'guard',KATB)` puts a sword in the hand.
+- Places: `village mountain dojo bridge shore sea_floor plaza cave`. Effects: `slash aura impact petals embers moon beam circle smoke dragon turtle cat candle`.
+- Anyone else who speaks gets their own shot with `voice=` and `capc=YEL` (yellow captions).
+- `python3 saga/lint.py stories/X.py` before every render catches wrong sound words and drawing errors.
+- Original characters and plots only, or real legends that have been looked up. Never a character, outfit or plot from a real show, and never a show's name in the title or tags.

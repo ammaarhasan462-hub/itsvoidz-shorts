@@ -8,3 +8,4 @@ Makes the animated story Shorts for the ItsVoidz YouTube channel. Everything is 
 - `POSTED.md`: every story made so far
 - `examples/`: the first ten stories
 - `videos` branch: the videos waiting to go out
+- `saga/`: a separate kit for longer anime-style stories, with its own examples

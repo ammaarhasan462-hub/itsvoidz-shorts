@@ -11,3 +11,6 @@ Channel: ItsVoidz (@itsvoidzz), id UCYLJR00AZNC4i2pUU2zV4EQ. Use the built-in br
 7. For each draft: Edit draft. Check the title. Type the description and up to three hashtags including #shorts. Audience: "No, it's not Made for Kids" (Ammaar's choice). Leave paid promotion alone. Open the Visibility step, expand Schedule, set the date and time (London time), take a screenshot to check them, then press Schedule. If the slot has already passed, use Public instead.
 8. After each one: `python3 q.py mark ID scheduled "2026-12-24 12:00" YOUTUBE_ID` (the id is in the video link).
 9. Reload the Shorts list and check every one shows Scheduled or Public, not Draft.
+
+## Videos marked FIRST
+On 28 Dec 2026 Ammaar asked for seven anime-style videos (a1_bell a2_loop a3_benkei a4_taro a5_sword a6_candle a7_npc) to go out on 29 Dec from 12:00, one an hour, ahead of the other waiting videos. `q.py status` shows them as "FIRST, not before 2026-12-29". Give them the first free main slots on 29 Dec, and never schedule them before that day. The new ten take the slots left after them. This note only covers videos marked FIRST; everything else follows the usual order.

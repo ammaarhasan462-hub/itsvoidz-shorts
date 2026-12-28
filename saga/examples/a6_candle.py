@@ -1,0 +1,83 @@
+from anime import *
+S=Story('a6_candle',"Every candle in this cave is somebody's LIFE",'block',voice='am_eric',speed=1.05,music=[(0,'koto'),(8,'tender'),(14,'none'),(15,'tender'),(18,'koto'),(20,'tender')],desc='I followed a cat into a cave I was never supposed to find. Then I saw the smallest candle.',tags=['anime','roblox story','animation','storytime','sad story'])
+SO=dict(top='#f4efe4',pants='#3a4a6a',robe='#4a6ab8',trim='#f4efe4',obi='#e8b03a',wig='messy',hair='#2a3a34',hair2='#3f5a4a',eyes='#4aa870',skin='#f4cfa8')
+HA=dict(top='#ffffff',pants='#e88a5a',robe='#f0a04a',trim='#fff6e0',obi='#c23b5a',wig='longa',hair='#4a2a3a',hair2='#6a4056',eyes='#c06a2a',mark='blush',skin='#f8d8b8')
+HAB=dict(HA,robe='#d8e4f0',obi='#a8b8d0',mark=None,skin='#f0dcc8');HAW=dict(HA,shoes='#ffd23f',pants='#ffd23f')
+SA=dict(SO,wig='short2');HB=dict(HA,wig='pony',tie2='#c23b5a');SOO=dict(SO,wig='topknot',hair='#e4e4ee',hair2='#ffffff',beard2='#f0f0f8');HOO=dict(HA,wig=None,hat='bun',hair='#e8e4f0',robe='#c87a4a',scarf='#c23b5a',specs=0)
+CK=dict(skin='#262433',top='#14131c',pants='#14131c',shoes='#14131c',robe='#1b1a26',trim='#3f3860',obi='#ffd23f',hood='#14131c',hat='bald',ears=1,hair='#14131c',eyes='#ffd23f',cape='#14131c')
+CV=cave();CW=cave(11,150)
+def cl(F,k=1.):cavelight(F,k)
+def ck(F,x,z,face='neutral',lan=True,sc=1.12,**k):
+    F.who(CK,x,z,face=face,sc=sc,**k)
+    if lan:y=1.55;F.add(tube((0,0,0),(0,1.9,0),.025,'#5a3d2a',0,6),T(x+.62,0,z+.35));F.add(LAN,T(x+.62,1.5+.03*math.sin(F.t*2),z+.48)@RZ(.06*math.sin(F.t*2)));F.glow(x+.62,1.75,z+.6,.7,'#ffb45a',.35,1.3);F.light(x+.5,1.9,z+1.1,'#ffc070',5,1.3)
+def nm(t):return sign_tex(t,320,110,'#c8a878','#2a1a14',border='#7a5a3a')
+NT={t:nm(t) for t in('TEACHER','BAKER','ME','HANA','')}
+def cand(F,name,x,z,h,r,y=.0,lit=1.,ph=0,w=.62):
+    F.add(STONE,T(x,y,z)@Sc(max(1,r*4.2),1,max(1,r*4.2)));candle(F,x,y+.5,z,h,r,lit,ph=ph)
+    if name is not None:F.sign(NT[name],w,w*.34,T(x,y+.17,z+.44*max(1,r*4.2)),MATTE)
+STONE=box(.72,.5,.8,'#5a5068',0,.06)
+def a1(F):cl(F,1.1);F.who(SO,0,-.5,face='shock',ry=math.pi*(1-ease(seg(F.t,1.6,2.4))) if 0 else math.pi,sc=.8)
+S.shot("There's a cave under our mountain. And every candle in it is somebody's life.",CV,cam((0,1.6,4.6),(0,1.7,-3),50,(0,1.9,3.0),(0,2.1,-4),50),a1,sfx=[(0,'wind',.8),('candle','bell',.5),('life','gong',.6)],hold=.4)
+def a2(F):cl(F,.7);k=F.at('not');cand(F,None,-.5,0,1.5,.16);cand(F,None,.5,0,.16,.13,lit=1-seg(k,-.1,.2));smoke(F,.5,.75,0,.22*seg(k,.0,.2),8)
+S.shot('Tall candle, long life. Short candle... not so long.',CV,cam((-.4,1.6,3.9),(-.3,1.35,0),42,(.3,1.2,3.3),(.15,1.05,0)),a2,sfx=[('tall','ding',.4),('not','whoosh',.4)],hold=.4)
+ENT=World('dusk',14);ground(ENT,'#5a7a4a');[ENT.add(cone(3.4-.2*i,7+i%2*2,('#5a5662','#4f4b58')[i%2],0,7),(-4.6,4.6,-7,7.2,0)[i],0,(-6,-6,-8,-8.4,-10.5)[i]) for i in range(5)];ENT.add(sphere(1.7,'#0c0a12',FLAT,16,1.15),0,.3,-5.6);[ENT.add(pine(ENT.rng,5.5),x,0,z) for x,z in((-3.4,-2.5),(3.5,-2.2),(-5,-1),(5.2,-.6))];ENT.add(grass_field(ENT.rng,9000,-8,8,-7,5,.24));ENT.sr=9
+def a3(F):F.light(0,2.6,3.4,'#e8d8ff',8,1.6);cat(F,.35+.2*F.u,0,lerp(.6,-2.6,F.u),ry=math.pi-.1,sc=1.15);F.who(SO,-.55,lerp(1.4,-.6,F.u),pose='sneak',ry=math.pi-.15,sc=.8);F.glow(0,1.2,-4.4,1.2,'#ffb45a',.35,1.3)
+S.shot('I only found it because I followed a cat.',ENT,cam((.2,1.7,6.0),(0,1.2,-1),44,(.1,1.5,4.8),(0,1.2,-1.5)),a3,sfx=[(.3,'step'),(.7,'step'),(1.1,'step'),('cat','pop')],hold=.25)
+def a4(F):
+    cl(F);k=F.at('stood');q=seg(k,-.05,.35)
+    if k<0:cat(F,.35,0,0,ry=-.25,sc=1.3,eyes='#ffd23f')
+    elif k<.35:smoke(F,.35,.0,.1,.9,30,'#2a2438');cat(F,.35,0,0,ry=-.25,sc=1.3*(1-q))
+    else:smoke(F,.35,.0,.1,.7*(1-seg(k,.4,1.)),20,'#2a2438')
+    if k>.18:ck(F,.35,-.1,face='neutral',lan=False,sc=1.12*back(seg(k,.18,.5)),ry=-.25)
+    F.who(SO,-.75,.3,face='neutral' if k<.1 else 'shock',ry=.8,sc=.8,pose='idle' if k<.1 else 'scared')
+S.shot('The cat sat down. Then it stood up. On two legs.',CV,cam((0,1.5,5.2),(-.05,1.1,0),43,(0,1.6,4.6),(-.05,1.25,0)),a4,sfx=[('sat','pop'),('stood','whoosh'),('stood+0.2','boom',.7),('legs','heart')],hold=.45)
+S.shot("You're not supposed to be in here.",CV,push(.35,1.75,0,3.4,2.8,42,-.1),lambda F:(cl(F),ck(F,.35,-.1,face='deadpan',talk=True)),voice='bm_lewis',speed=.98,capc=YEL,sfx=[(0,'heart')],hold=.3)
+def a6(F):cl(F);k=F.at('gerald');ck(F,.45,-.2,face='neutral' if F.at('death')<-.2 else 'deadpan' if k<-.2 else 'smile',ry=-.3,pose='idle' if k<-.2 else 'hips');F.who(SO,-.72,.2,face='worried' if F.at('death')<-.1 else 'shock' if k<0 else 'neutral',ry=.7,sc=.8)
+S.shot('He said he looks after the candles. He said people call him Death. He said he prefers Gerald.',CV,cam((0,1.6,5.2),(0,1.35,0),43,(.05,1.6,4.5),(0,1.4,0)),a6,sfx=[('death','gong',.8),('gerald','boing',.6)],hold=.4)
+def a7(F):
+    cl(F,.9);X=[-2.6,-.9,.9];u=[F.at('teacher'),F.at('baker'),F.at('me')]
+    for i,(n,h) in enumerate((('TEACHER',.85),('BAKER',.55),('ME',2.0))):cand(F,n,X[i],0,h,.13 if n!='ME' else .2,ph=i)
+S.shot('Every candle had a name on it. My teacher. The baker. And me.',CV,(((-2.6,1.4,4.6),(-2.2,1.0,0),42),((-2.65,1.3,3.5),(-2.55,.95,0),42),((-2.65,1.3,3.4),(-2.55,.95,0),42),((-.95,1.3,3.4),(-.9,.9,0),42),((1.0,1.5,4.2),(.85,1.35,0),42)),a7,sfx=[('teacher','tick'),('baker','tick'),('me','ding',.5)],hold=.35)
+def a8(F):cl(F,.9);k=F.at('tiny');cand(F,'ME',-.55,0,2.0,.2);cand(F,'HANA',.62,0,.17,.12,lit=.8+.35*math.sin(F.t*17)*math.sin(F.t*5),ph=2)
+S.shot("And next to mine, there was a tiny one. The flame was shaking. It said Hana.",CV,cam((-.3,1.9,4.3),(-.2,1.5,0),43,(.55,1.0,2.4),(.55,.62,0)),a8,sfx=[('tiny','heart'),('shaking','heart'),('hana','boom',.6)],hold=.45)
+RM=inside('indoor','#c8d8c8','#9a7450',w=5.6,d=5,h=3.3);RM.add(window(1.5,1.4,'#fff0c0',mat=GLOW),-1.2,1.3,-2.42);RM.add(shelf(RM.rng,1.3,2.2),1.9,0,-2.2)
+def a9(F):F.light(-1.0,2.4,1.6,'#fff0c8',7,1.);F.add(bed('#7ab0a0'),T(.4,0,-.5));F.who(HAB,.4,.0,y=.60,sc=.85,face='smile',pose='sleep',pitch=-1.25,noblink=1);F.add(box(1.5,.24,1.5,'#7ab0a0',0,.08),T(.4,.84,.30));F.add(chair('#8a5a3a'),T(-.95,0,.2)@RY(.9));F.who(SO,-.90,.25,y=.05,sc=.8,pose='sit',face='sad',ry=.9)
+S.shot("Hana's my best friend. She'd been really ill since the spring.",RM,cam((-.1,2.9,4.0),(-.05,.95,-.2),43,(0,2.6,3.4),(0,1.0,-.2)),a9,sfx=[('ill','heart'),(0,'tick',.5)],hold=.35)
+S.shot('I said, make it bigger. He shook his head.',CV,cam((0,1.6,5.0),(0,1.35,0),43,(0,1.6,4.3),(0,1.4,0)),lambda F:(cl(F),ck(F,.5,-.2,face='sad',ry=-.35,look=.4*math.sin(F.t*9)*(1 if F.at('shook')>-.1 else 0)),F.who(SO,-.7,.2,face='angry' if F.at('shook')<.2 else 'sad',ry=.7,sc=.8,pose='pointside' if F.at('shook')<-.2 else 'idle')),sfx=[('bigger','thud',.4),('shook','heart')],hold=.25)
+S.shot("I only look after them. I can't make them longer.",CV,push(.5,1.75,-.1,3.3,2.8,42,-.2),lambda F:(cl(F),ck(F,.5,-.2,face='sad',talk=True,ry=-.1)),voice='bm_lewis',speed=.98,capc=YEL,sfx=[('longer','heart')],hold=.4)
+S.shot('So I said, fine. She can have some of mine.',CV,push(-.7,1.28,.2,3.1,2.3,42,.2),lambda F:(cl(F),F.who(SO,-.7,.2,face='angry' if F.at('mine')<0 else 'fierce' if 0 else 'neutral',ry=.2,sc=.8,noblink=1)),sfx=[('fine','thud'),('mine','taiko')],hold=.4)
+S.shot('He laughed. Then he saw that I meant it.',CV,push(.5,1.75,-.1,3.7,2.9,42,-.2),lambda F:(cl(F),ck(F,.5,-.2,face='happy' if F.at('then')<0 else 'shock' if F.at('meant')>-.2 else 'neutral',ry=-.1,pose='hips' if F.at('then')<0 else 'idle')),sfx=[('laughed','boing',.4),('meant','heart')],hold=.4)
+S.shot('In four thousand years, people have begged me. Tricked me. Robbed me. Nobody ever asked to share.',CV,cam((.3,1.8,4.4),(.3,1.6,0),43,(.4,1.75,2.7),(.48,1.75,0)),lambda F:(cl(F),ck(F,.5,-.2,face='calm' if F.at('nobody')<0 else 'sad',talk=True,ry=-.1)),voice='bm_lewis',speed=1.0,capc=YEL,sfx=[('begged','tick'),('tricked','tick'),('robbed','tick'),('share','heart')],hold=.45)
+def drip(F,q):
+    for i in range(7):p=(F.t*.9+i/7)%1;F.add(DRP,T(.02+.03*math.sin(i*2),1.62-1.05*p,.05),tint='#fff0d0')
+DRP=sphere(.04,'#ffffff',GLOSS,7)
+def a16(F):cl(F,.8);u=F.u;h=.17+.55*ease(u);cand(F,'HANA',0,0,h,.13+.07*u,ph=1);m=T(-1.02,2.72-.05*math.sin(F.t*2),.05)@RZ(-2.0);F.add(MYC,m);fx,fy=.17,2.16;F.glow(fx,fy+.08,.05,.22,'#ffd27a',.95,2.);F.glow(fx,fy+.20,.05,.13,'#fff0b0',.95,2.);F.glow(fx,fy+.1,.05,.8,'#ff9a3a',.2,1.);[F.add(DRP,T(.08,2.08-(2.08-.55-h)*((F.t*1.1+i/6)%1)**1.6,.08)@Sc(1,1.5,1),tint='#fff0d0') for i in range(6)];F.who(SO,-1.2,-.35,y=.75,sc=.8,face='worried',pose='hold',ry=.9)
+MYC=cyl(.12,1.3,'#f6ead0',GLOSS,12)
+S.shot("I held my candle over hers. And the wax ran down, until you couldn't tell which was which.",CV,cam((-.3,1.9,4.6),(-.2,1.6,0),44,(.1,1.7,3.6),(0,1.45,0)),a16,sfx=[('wax','sparkle',.5),('which','sparkle',.4)],hold=.25)
+TWO=join([cyl(.27,1.0,'#f6ead0',GLOSS,16),cyl(.29,.04,'#fff4e0',GLOSS,16).move(0,.97)]+[tube((.25*math.cos(a),1.0,.25*math.sin(a)),(.29*math.cos(a),1.0-l,.29*math.sin(a)),.05,'#fff4e0',GLOSS,6) for a,l in((.4,.5),(1.3,.75),(2.2,.4),(2.9,.6),(1.8,.55))]+[cyl(.012,.08,'#2a1a10',0,4).move(sx*.12,1.0) for sx in(-1,1)])
+NT['BOTH']=sign_tex('HANA + ME',420,120,'#c8a878','#2a1a14',border='#7a5a3a')
+def two(F,x=0,z=0,y=0):
+    F.add(STONE,T(x,y,z)@Sc(1.25,1,1.2));F.add(TWO,T(x,y+.5,z));F.sign(NT['BOTH'],.82,.235,T(x,y+.14,z+.485),MATTE)
+    for i,sx in enumerate((-1,1)):a=x+sx*.12+.02*math.sin(F.t*(8+i)+i);s=.19*(1+.08*math.sin(F.t*(12+i)));F.glow(a,y+1.66,z,s,'#ffd27a',.95,2.);F.glow(a,y+1.76,z,s*.6,'#fff0b0',.95,2.);F.glow(a,y+1.7,z,.85,'#ff9a3a',.18,1.)
+S.shot('One candle. Two flames.',CV,cam((.2,1.7,4.0),(0,1.2,0),42,(0,1.5,2.9),(0,1.2,0)),lambda F:(cl(F,.8),two(F)),sfx=[('one','bell',.6),('two','sparkle')],hold=.75)
+DR=World('day',3);ground(DR);DR.add(jhouse(4.6,3.2,2.5,lit=False),-3.2,0,-3.4);DR.add(cherry(DR.rng,4.6),3.2,0,-4);DR.add(cherry(DR.rng,4.0),4.4,0,-1.5);DR.add(fence(12,1.2,1.0),0,0,-5.4);DR.add(grass_field(DR.rng,9000,-8,8,-9,5,.2));hills(DR);clouds(DR);DR.sr=9
+S.shot('The next morning, Hana knocked on my door. In her wellies. Asking if I was coming out.',DR,cam((0,1.6,5.6),(0,1.1,0),44,(0,1.45,4.4),(.05,1.1,0)),lambda F:(key(F,k=.7),petals(F,30),F.who(HAW,.6,.1,sc=.82,face='happy' if F.at('asking')>0 else 'smile',ry=-.35,pose='wave' if F.at('asking')>0 else 'hips',talk=0),F.who(SO,-.62,0,sc=.8,face='shock' if F.at('wellies')<0 else 'cry' if F.at('asking')<0 else 'happy',ry=.45)),sfx=[(.0,'knock',.8),('wellies','boing',.4),('out','bell',.5)],hold=.35)
+WL=World('sunset',5);ground(WL);WL.add(box(9,1.35,.5,'#c8b8a0',0,.04),0,0,-1.6);WL.add(box(9.2,.14,.7,'#39415a',0,.03),0,1.35,-1.6);WL.add(cherry(WL.rng,5),2.6,0,-3.4);WL.add(cherry(WL.rng,4.6),-3.2,0,-3.8);hills(WL,cols=('#7a6a6a','#6a5a60'));WL.sr=8
+def a19(F):key(F,k=.7);petals(F,24);F.add(CAKE,T(0,.52,.3));F.add(table(1.3,.52,.8,'#7a4a30'),T(0,0,.3));[F.glow(.2*math.cos(a),.98,.3+.2*math.sin(a),.06,'#ffd27a',.9,2.) for a in np.arange(5)*TAU/5];F.who(SO,-.72,0,sc=.8,face='happy',ry=.5);F.who(HA,.72,0,sc=.82,face='happy',ry=-.5);cat(F,.1,1.49,-1.55,ry=.1,sc=1.1)
+CAKE=join([cyl(.36,.26,'#fff0e0',GLOSS,20),cyl(.37,.07,'#ff8fb0',GLOSS,20).move(0,.21)]+[cyl(.018,.16,'#7ac0ff',0,6).move(.2*math.cos(a),.27,.2*math.sin(a)) for a in np.arange(5)*TAU/5])
+S.shot('We never talked about it. But every birthday, there was a cat on the wall.',WL,cam((0,1.8,5.6),(0,1.2,-.3),44,(.05,1.7,4.6),(.05,1.35,-.5)),a19,sfx=[('birthday','cheer',.3),('cat','pop'),('wall','bell',.4)],hold=.3)
+def a20(F):
+    key(F,k=.8);petals(F,40);n=[F.at('fell'),F.at('laughed')];i=0 if n[0]<-.15 else 1 if n[1]<-.15 else 2
+    F.who(SA,-.62,0,face=('smile','angry','happy')[i],ry=(.3,-.9,.45)[i],pose='idle' if i<2 else 'idle',roll=0 if i<2 else .07*math.sin(F.t*14));F.who(HB,.62,0,face=('smile','angry','happy')[i],ry=(-.3,.9,-.45)[i],pose='idle' if i!=1 else 'hips',roll=0 if i<2 else .07*math.sin(F.t*14+1))
+S.shot('We grew up. We fell out twice. We laughed at everything.',DR,cam((0,1.7,5.4),(0,1.35,0),43,(0,1.6,4.7),(0,1.35,0)),a20,sfx=[('grew','pop'),('fell','thud',.6),('laughed','boing',.5)],hold=.3)
+HO=dojo('dim',7,w=6.4,d=5.6,h=3.3)
+def a21(F):
+    F.light(-.2,2.2,2.6,'#ffc88a',8,2.3);k=F.at('stood');q=seg(k,-.05,.35);F.who(SOO,-1.05,-.4,face='calm' if k<.1 else 'smile',pose='sit',y=0,ry=.5,sc=.92);F.who(HOO,-.05,-.9,face='smile',pose='sit',y=0,ry=.2,sc=.9)
+    if k<0:cat(F,.95,0,lerp(1.4,.2,ease(seg(F.t,0,1.6))),ry=math.pi+.5 if F.at('sat')<0 else -.4,sc=1.2)
+    else:smoke(F,.95,0,.2,.8*(1-seg(k,.3,1.)),26,'#2a2438')
+    if k>.18:ck(F,.95,.0,face='smile',lan=False,sc=1.1*back(seg(k,.18,.5)),ry=-.5)
+S.shot('Eighty years later, the cat came in, and sat down. Then it stood up.',HO,cam((0,1.8,5.6),(-.05,1.2,-.2),44,(0,1.7,4.9),(-.05,1.3,-.2)),a21,sfx=[(.2,'tick'),(1.0,'tick'),('sat','pop'),('stood','whoosh'),('up','heart')],hold=.4)
+S.shot('Both of you?',HO,push(.95,1.75,.0,3.3,2.8,42,-.3),lambda F:(F.light(.4,2.2,2.6,'#ffc88a',8,2.3),ck(F,.95,0,face='smile',lan=False,talk=True,ry=-.25)),voice='bm_lewis',speed=.9,capc=YEL,sfx=[('both','heart')],hold=.35)
+S.shot('Both of us, I said. Hana already had her coat on.',HO,cam((-.4,1.6,4.6),(-.45,1.2,-.4),43,(-.4,1.55,3.9),(-.45,1.25,-.4)),lambda F:(F.light(-.2,2.2,2.6,'#ffc88a',8,2.3),F.who(SOO,-1.0,-.4,face='smile+' if F.at('said')<0 and int(F.t*9)%2 else 'smile',ry=.4,sc=.92),F.who(dict(HOO,coat='#c23b3b',robe=None),.12,-.5,face='happy',pose='hips',ry=-.15,sc=.9)),sfx=[('coat','pop')],hold=.45)
+S.shot("I asked him, did we get half each? He shook his head.",CW,cam((.05,1.8,6.6),(.05,1.4,0),44,(.05,1.7,5.7),(.05,1.45,0)),lambda F:(cl(F),ck(F,0,-.7,face='smile',look=.4*math.sin(F.t*9)*(1 if F.at('shook')>-.1 else 0)),F.who(SOO,-1.0,.2,face='neutral',ry=.6,sc=.92),F.who(HOO,1.05,.35,face='smile',ry=-.6,sc=.9)),sfx=[('half','heart')],hold=.3)
+S.shot('Funny thing about candles. When you share one... it burns for twice as long.',CV,cam((-.5,1.7,4.6),(-.2,1.4,-.3),44,(0,1.45,2.8),(0,1.25,0)),lambda F:(cl(F,.8),two(F),ck(F,-.72,-1.5,face='smile' if F.at('share')<0 else 'calm',lan=False,ry=.4,talk=True)),voice='bm_lewis',speed=.94,capc=YEL,sfx=[('share','heart'),('long','bell',.7)],hold=1.8)

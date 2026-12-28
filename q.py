@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The queue of videos waiting to go on YouTube. queue.json lives on main; the video files live on the "videos" branch.
 python3 q.py status                 how many are waiting, and which
-python3 q.py add ID [ID...]         queue finished videos from out/ (needs out/ID.mp4 and out/ID.json) and push
+python3 q.py add ID [ID...]         queue finished videos from out/ (needs out/ID.mp4 and out/ID.json) and push; add --first 2026-12-29 to put them ahead of everything, not to go out before that day
 python3 q.py js N                   the script that loads the first N waiting videos into YouTube Studio's upload box
 python3 q.py mark ID STATE [WHEN] [YOUTUBE_ID]   STATE = scheduled, posted or skipped; pushes
 """
@@ -22,13 +22,15 @@ def push_main(msg):
         if not git('push','-q','origin','HEAD:main',ok=True).returncode:return
         time.sleep(5);git('pull','-q','--rebase','origin','main',ok=True)
     sys.exit('could not push main')
-def waiting(q):return sorted((x for x in q if x['state']=='waiting'),key=lambda x:x['added'],reverse=True)  # newest day first
+def waiting(q):return sorted((x for x in q if x['state']=='waiting'),key=lambda x:(bool(x.get('first')),x['added']),reverse=True)  # videos marked first, then newest day first
 def add(ids):
+    fd=None
+    if '--first' in ids:k=ids.index('--first');fd=ids[k+1];ids=ids[:k]+ids[k+2:]
     q=load();have={x['id'] for x in q};new=[]
     for i in ids:
         if i in have:sys.exit(f'{i} is already in the queue')
-        m=json.load(open(f'out/{i}.json'));assert m['seconds']<60 and len(m['title'])<=100
-        new.append(dict(id=i,title=m['title'],desc=m['desc'],tags=m['tags'],seconds=m['seconds'],file=f'{i}.mp4',added=str(datetime.date.today()),state='waiting'))
+        m=json.load(open(f'out/{i}.json'));assert m['seconds']<175 and len(m['title'])<=100
+        new.append(dict(id=i,title=m['title'],desc=m['desc'],tags=m['tags'],seconds=m['seconds'],file=f'{i}.mp4',added=str(datetime.date.today()),state='waiting',**({'first':fd} if fd else {})))
     w=tempfile.mkdtemp();old=w+'/old';n=w+'/new';keep=waiting(q)
     if keep:git('clone','-q','--depth','1','--branch','videos',origin(),old)
     git('init','-q',n);git('checkout','-q','--orphan','videos',cwd=n);git('remote','add','origin',origin(),cwd=n)
@@ -59,4 +61,4 @@ if __name__=='__main__':
     elif a[0]=='js':js(int(a[1]))
     elif a[0]=='mark':mark(*a[1:])
     else:
-        q=load();w=waiting(q);print(len(w),'waiting');[print(' ',x['added'],x['id'],'|',x['title'],'|',x['desc'],'|',' '.join('#'+t.replace(' ','') for t in x['tags'][:2])) for x in w];print('last posted:',[ (x['id'],x.get('when')) for x in q if x['state']!='waiting'][-3:])
+        q=load();w=waiting(q);print(len(w),'waiting');[print(' ',(f"FIRST, not before {x['first']}" if x.get('first') else x['added']),x['id'],'|',x['title'],'|',x['desc'],'|',' '.join('#'+t.replace(' ','') for t in x['tags'][:2])) for x in w];print('last posted:',[ (x['id'],x.get('when')) for x in q if x['state']!='waiting'][-3:])
