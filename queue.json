@@ -1002,7 +1002,9 @@
   "seconds": 42.87,
   "file": "b42_mayor.mp4",
   "added": "2026-12-28",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-28 19:00",
+  "youtube": "TjhTB4j9aPU"
  },
  {
   "id": "b43_post",
