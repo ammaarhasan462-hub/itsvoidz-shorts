@@ -16,11 +16,18 @@ def git(*a,cwd='.',ok=False):
 origin=lambda:git('remote','get-url','origin').stdout.strip()
 def base():return 'https://raw.githubusercontent.com/'+re.sub(r'^.*github\.com[:/]','',origin()).removesuffix('.git')+'/videos/'
 def push_main(msg):
+    """push to main. if another chat pushed meanwhile, merge the two queues entry by entry so neither side loses anything"""
     git('add','-A')
     if git('diff','--cached','--quiet',ok=True).returncode:git('commit','-qm',msg)
-    for i in range(3):
+    for i in range(4):
         if not git('push','-q','origin','HEAD:main',ok=True).returncode:return
-        time.sleep(5);git('pull','-q','--rebase','origin','main',ok=True)
+        time.sleep(3);git('fetch','-q','origin','main');old=git('merge-base','HEAD','FETCH_HEAD').stdout.strip();get=lambda r:json.loads(git('show',f'{r}:{Q}').stdout)
+        was={x['id']:x for x in get(old)};mine=load();theirs=get('FETCH_HEAD');me={x['id']:x for x in mine};ids={x['id'] for x in theirs}
+        out=[me[x['id']] if x['id'] in me and me[x['id']]!=was.get(x['id']) else x for x in theirs]+[x for x in mine if x['id'] not in ids]
+        git('rebase','-X','theirs','FETCH_HEAD',ok=True)
+        if os.path.exists(git('rev-parse','--git-path','rebase-merge').stdout.strip()):git('rebase','--abort',ok=True);sys.exit('could not merge with main, nothing was lost: sort it out by hand')
+        save(out);git('add',Q)
+        if git('diff','--cached','--quiet',ok=True).returncode:git('commit','-qm',msg+' (merged queue)')
     sys.exit('could not push main')
 def waiting(q):return sorted((x for x in q if x['state']=='waiting'),key=lambda x:(bool(x.get('first')),x['added']),reverse=True)  # videos marked first, then newest day first
 def add(ids):

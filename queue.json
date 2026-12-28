@@ -1151,5 +1151,56 @@
   "state": "posted",
   "when": "2026-12-28 14:32",
   "youtube": "r1CCtHITb_Q"
+ },
+ {
+  "id": "a2_loop",
+  "title": "The dragon burns my city EVERY night. This is night 412.",
+  "desc": "Every morning I wake up and it is the same day again. Nobody remembers. Except one person.",
+  "tags": [
+   "anime",
+   "roblox story",
+   "time loop",
+   "animation",
+   "storytime"
+  ],
+  "seconds": 74.27,
+  "file": "a2_loop.mp4",
+  "added": "2026-12-28",
+  "state": "waiting",
+  "first": "2026-12-29"
+ },
+ {
+  "id": "a3_benkei",
+  "title": "I took 999 swords. Then I met a boy with a flute.",
+  "desc": "A real Japanese legend, more than 800 years old. The monk Benkei, the boy Yoshitsune, and one bridge.",
+  "tags": [
+   "anime",
+   "samurai",
+   "japanese legend",
+   "roblox story",
+   "storytime"
+  ],
+  "seconds": 82.5,
+  "file": "a3_benkei.mp4",
+  "added": "2026-12-28",
+  "state": "waiting",
+  "first": "2026-12-29"
+ },
+ {
+  "id": "a4_taro",
+  "title": "I was gone for 3 DAYS. 300 years had passed.",
+  "desc": "The real Japanese legend of Urashima Taro. People were writing it down about 1,300 years ago, and isekai anime goes all the way back to it.",
+  "tags": [
+   "anime",
+   "isekai",
+   "japanese legend",
+   "roblox story",
+   "storytime"
+  ],
+  "seconds": 73.0,
+  "file": "a4_taro.mp4",
+  "added": "2026-12-28",
+  "state": "waiting",
+  "first": "2026-12-29"
  }
 ]
