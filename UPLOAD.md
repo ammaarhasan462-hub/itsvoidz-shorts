@@ -13,4 +13,9 @@ Channel: ItsVoidz (@itsvoidzz), id UCYLJR00AZNC4i2pUU2zV4EQ. Use the built-in br
 9. Reload the Shorts list and check every one shows Scheduled or Public, not Draft.
 
 ## Videos marked FIRST
-On 28 Dec 2026 Ammaar asked for seven anime-style videos (a1_bell a2_loop a3_benkei a4_taro a5_sword a6_candle a7_npc) to go out on 29 Dec from 12:00, one an hour, ahead of the other waiting videos. `q.py status` shows them as "FIRST, not before 2026-12-29". Give them the first free main slots on 29 Dec, and never schedule them before that day. The new ten take the slots left after them. This note only covers videos marked FIRST; everything else follows the usual order.
+`q.py add --first 2026-12-29 ID` puts a video ahead of everything, not to go out before that day; `q.py status` shows it as "FIRST". On 28 Dec 2026 Ammaar asked for seven anime-style videos to go out ahead of the others: they are already on YouTube, scheduled for 29 Dec at 12:00 to 18:00. So on 29 Dec only 19:00, 20:00 and 21:00 are free of the main ten slots, then 22:00 and 23:00. Always look at `queue.json` for slots already taken before choosing one.
+
+## Notes from 28 Dec 2026
+- 22 videos went up in one day with no limit message, so the limit is not always about 11. If YouTube shows the message, stop as described above.
+- Studio takes full stops out of titles made from file names: retype the title in the draft.
+- The time box is a list. Click it, then click the time in the list. Typing a time and pressing Enter puts it back to 00:00.
