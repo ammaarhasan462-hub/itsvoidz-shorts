@@ -1183,8 +1183,10 @@
   "seconds": 82.5,
   "file": "a3_benkei.mp4",
   "added": "2026-12-28",
-  "state": "waiting",
-  "first": "2026-12-29"
+  "state": "scheduled",
+  "first": "2026-12-29",
+  "when": "2026-12-29 14:00",
+  "youtube": "xVXraVycAlY"
  },
  {
   "id": "a4_taro",
