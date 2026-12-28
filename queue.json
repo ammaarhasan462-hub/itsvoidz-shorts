@@ -929,5 +929,53 @@
   "file": "b41_photo.mp4",
   "added": "2026-12-28",
   "state": "waiting"
+ },
+ {
+  "id": "s42_shoes",
+  "title": "This thief only steals LEFT shoes",
+  "desc": "62 houses. 62 left shoes. Then the detective gets a phone call from the next town.",
+  "tags": [
+   "mystery",
+   "funny",
+   "detective",
+   "story",
+   "animation"
+  ],
+  "seconds": 45.43,
+  "file": "s42_shoes.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
+ },
+ {
+  "id": "s43_crates",
+  "title": "3 crates. Every label is WRONG. Which one do you open?",
+  "desc": "One is cats. One is tigers. One is both. You get one go. Can you solve it before Priya does?",
+  "tags": [
+   "riddle",
+   "puzzle",
+   "brain teaser",
+   "funny",
+   "animation"
+  ],
+  "seconds": 51.83,
+  "file": "s43_crates.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
+ },
+ {
+  "id": "s44_tomorrow",
+  "title": "You can see TOMORROW from this island",
+  "desc": "Two real islands, less than three miles apart and 21 hours apart. So what does tomorrow look like?",
+  "tags": [
+   "facts",
+   "true story",
+   "new year",
+   "geography",
+   "animation"
+  ],
+  "seconds": 50.1,
+  "file": "s44_tomorrow.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
  }
 ]
