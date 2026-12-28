@@ -948,7 +948,9 @@
   "seconds": 45.43,
   "file": "s42_shoes.mp4",
   "added": "2026-12-28",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-28 16:00",
+  "youtube": "E5Za_azR7uY"
  },
  {
   "id": "s43_crates",
