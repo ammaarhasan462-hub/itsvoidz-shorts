@@ -865,5 +865,69 @@
   "file": "b39_nice.mp4",
   "added": "2026-12-27",
   "state": "waiting"
+ },
+ {
+  "id": "s40_notes",
+  "title": "Someone keeps leaving NOTES on my fridge",
+  "desc": "I live alone. Every morning there is a new one. Read the last note very carefully.",
+  "tags": [
+   "horror",
+   "scary story",
+   "creepy",
+   "animation",
+   "plot twist"
+  ],
+  "seconds": 42.73,
+  "file": "s40_notes.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
+ },
+ {
+  "id": "s41_wall",
+  "title": "He kicks EVERY ball out of the stadium. On purpose.",
+  "desc": "412 balls over the roof in nine years. Then somebody finally went round the back to look.",
+  "tags": [
+   "football",
+   "soccer",
+   "story",
+   "animation",
+   "plot twist"
+  ],
+  "seconds": 55.53,
+  "file": "s41_wall.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
+ },
+ {
+  "id": "b40_pins",
+  "title": "In this town, the bowling PINS bowl back",
+  "desc": "You bowl. They fall over. Then it is their turn. Dex is number seven.",
+  "tags": [
+   "funny",
+   "in this town",
+   "bowling",
+   "sport",
+   "animation"
+  ],
+  "seconds": 40.4,
+  "file": "b40_pins.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
+ },
+ {
+  "id": "b41_photo",
+  "title": "In this town, the school photo has one EXTRA kid",
+  "desc": "Same boy. Same jumper. Every year, one row closer to the front. Watch where he is standing.",
+  "tags": [
+   "horror",
+   "in this town",
+   "scary story",
+   "school",
+   "animation"
+  ],
+  "seconds": 40.3,
+  "file": "b41_photo.mp4",
+  "added": "2026-12-28",
+  "state": "waiting"
  }
 ]
