@@ -1060,7 +1060,9 @@
   "seconds": 41.5,
   "file": "s45_loop.mp4",
   "added": "2026-12-28",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-28 22:00",
+  "youtube": "eBHbaHhBfBA"
  },
  {
   "id": "a1_glow",
