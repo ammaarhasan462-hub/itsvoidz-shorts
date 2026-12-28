@@ -75,3 +75,7 @@ Add a line per story after posting. Never reuse a plot, twist, main character or
 | 2026-12-27 | Break your New Year's resolution and it comes to GET you | block | comedy, heartwarming, New Year | Trainers chase Dad, a hoover eats the mayor's hat; Grandad's 1961 record player tells him to ask Jean to dance, and hers says say yes |
 | 2026-12-27 | In this town, we all wave at an EMPTY train | block | mystery, creepy | Dot gets on and it is full of people waving at her town, where nobody has lived for a hundred years; it's just polite |
 | 2026-12-27 | In this town, boxers fight with COMPLIMENTS | block | sport, comedy | Unbeaten Gladys floors Albie with kind words until he asks if she is all right, which nobody ever has |
+| 2026-12-28 | Someone keeps leaving NOTES on my fridge | stick | horror | The notes warn that it hums when it's hungry and cannot read; the last one says stop reading these out loud |
+| 2026-12-28 | He kicks EVERY ball out of the stadium. On purpose. | stick | football, heartwarming | 412 balls over the roof, all for the kids behind the wall who only had a tin can; the new striker is one of them |
+| 2026-12-28 | In this town, the bowling PINS bowl back | block | sport, comedy | Pin captain Keith gets a strike except for Gran, who throws the ball back; then a giant up above says my go |
+| 2026-12-28 | In this town, the school photo has one EXTRA kid | block | horror | The boy moves one row nearer each generation; Suki ends up in the photo in his place, two rows from the front |
