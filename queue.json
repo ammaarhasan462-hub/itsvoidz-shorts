@@ -1288,5 +1288,69 @@
   "first": "2026-12-29",
   "when": "2026-12-29 18:00",
   "youtube": "RYAvemAnuv8"
+ },
+ {
+  "id": "s50_penguin",
+  "title": "This PENGUIN is a Major General. Really.",
+  "desc": "Major General Sir Nils Olav is real. He lives at Edinburgh Zoo. Lars is not real, but we feel for him.",
+  "tags": [
+   "facts",
+   "funny",
+   "penguin",
+   "true story",
+   "animation"
+  ],
+  "seconds": 54.83,
+  "file": "s50_penguin.mp4",
+  "added": "2026-12-29",
+  "state": "waiting"
+ },
+ {
+  "id": "s51_dummy",
+  "title": "This shop dummy wears what I'll wear TOMORROW",
+  "desc": "It was quite handy, actually. Until the night the window was empty.",
+  "tags": [
+   "horror",
+   "scary story",
+   "creepy",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 48.77,
+  "file": "s51_dummy.mp4",
+  "added": "2026-12-29",
+  "state": "waiting"
+ },
+ {
+  "id": "s52_plumber",
+  "title": "They signed the WRONG man. He is a plumber.",
+  "desc": "Same name, same town, wrong phone number. Billy Thunder has a four year contract and a plunger.",
+  "tags": [
+   "football",
+   "funny",
+   "story",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 57.2,
+  "file": "s52_plumber.mp4",
+  "added": "2026-12-29",
+  "state": "waiting"
+ },
+ {
+  "id": "s54_ropes",
+  "title": "2 ropes. 45 minutes. No clock. Can you do it?",
+  "desc": "Each rope burns for one hour, but never evenly. Pause at the question and have a go.",
+  "tags": [
+   "riddle",
+   "puzzle",
+   "brain teaser",
+   "funny",
+   "animation"
+  ],
+  "seconds": 57.23,
+  "file": "s54_ropes.mp4",
+  "added": "2026-12-29",
+  "state": "waiting"
  }
 ]

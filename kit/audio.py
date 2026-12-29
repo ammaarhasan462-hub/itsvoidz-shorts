@@ -93,6 +93,11 @@ def sfx(n):
     if n=='elevator':t=tt(1.);return nrm(np.concatenate([tone(988,.45,((1,1),(2,.3)))*env(.45,.003,2.6),tone(784,.8,((1,1),(2,.3)))*env(.8,.003,2.8)]),.42)
     if n=='clap':return nrm(sum(np.pad(bp(noise(.09),700,3800)*env(.09,.001,3),(int(o*SR),int((.05-o)*SR)))[:int(.13*SR)] for o in(0,.012,.026)),.6)
     if n=='crack':return nrm(bp(noise(.16),500,5200)*env(.16,.001,4.5)+sweep(420,120,.16)*env(.16,.001,4),.7)
+    if n in('hum','humlow'):
+        # a wordless hummed tune, and the same tune from something much bigger
+        k=1. if n=='hum' else .25;out=[]
+        for m,l in((57,.42),(60,.42),(62,.42),(60,.42),(64,.84),(62,.42),(57,.8)):t=tt(l);f=440*2**((m-69)/12)*k*(1 if n=='hum' else 2)*(1+.006*np.sin(2*math.pi*5.2*t));p=2*math.pi*np.cumsum(f*np.ones(len(t)))/SR;out.append(sum(a*np.sin(p*h) for h,a in((1,1),(2,.5),(3,.28),(4,.12),(5,.06)))*np.minimum(1,np.minimum(t/.06,(l-t)/.07)))
+        return nrm(np.concatenate(out),.55 if n=='hum' else 1.)
     raise KeyError('no such sound: '+n)
 _S={}
 def get(n):
