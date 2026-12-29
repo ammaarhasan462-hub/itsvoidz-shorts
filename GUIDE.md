@@ -7,6 +7,7 @@ Everything is drawn, voiced and scored by code: a small 3D renderer in C, a free
 2. Read `POSTED.md`, the list of every story so far. Never repeat a plot, twist, main character or title.
 3. Write each story as `stories/<id>.py`. Read two or three files in `examples/` first: they are the best guide to the kit.
 4. `python3 kit/make.py stories/X.py info` for length and line timings. Aim for 40 to 58 seconds, never 60 or more.
+   `python3 kit/lint.py X Y ...` checks every sound cue in a few seconds. Run it before rendering: a cue word that isn't in the shot only fails at render time.
 5. `python3 kit/make.py stories/X.py sheet 1` and look at `work/X_sheet.jpg`. Fix the list under "Look for" and preview again (`sheet 2 3,7` = two frames each of shots 3 and 7).
 6. `./run.sh X Y ...` renders two at a time, about 11 minutes a pair. Run at most two stories per foreground command, with the 10 minute limit in mind, or in the background while you write the next ones.
 7. `./check.sh X Y ...` then look at every `work/X_film.jpg`. To fix one shot in a finished video without redoing it: `python3 kit/make.py stories/X.py patch out/X.mp4 12,14` (only if the words, and so the timing, have not changed).
