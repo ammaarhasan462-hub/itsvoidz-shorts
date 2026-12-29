@@ -1321,7 +1321,9 @@
   "seconds": 48.77,
   "file": "s51_dummy.mp4",
   "added": "2026-12-29",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-29 20:00",
+  "youtube": "GxBSfdSidh4"
  },
  {
   "id": "s52_plumber",
