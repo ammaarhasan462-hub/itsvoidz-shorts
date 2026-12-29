@@ -1352,5 +1352,85 @@
   "file": "s54_ropes.mp4",
   "added": "2026-12-29",
   "state": "waiting"
+ },
+ {
+  "id": "b50_hum",
+  "title": "In this town, somebody always has to be HUMMING",
+  "desc": "Day and night, for two hundred years. Then Bea got the hiccups. Turn your sound up for the end.",
+  "tags": [
+   "horror",
+   "in this town",
+   "scary story",
+   "creepy",
+   "animation"
+  ],
+  "seconds": 44.9,
+  "file": "b50_hum.mp4",
+  "added": "2026-12-29",
+  "state": "waiting"
+ },
+ {
+  "id": "b51_trampoline",
+  "title": "In this town, the trampoline champion hasn't come DOWN yet",
+  "desc": "She went up three weeks ago. Max is in charge of sandwiches.",
+  "tags": [
+   "funny",
+   "in this town",
+   "sport",
+   "trampoline",
+   "animation"
+  ],
+  "seconds": 41.37,
+  "file": "b51_trampoline.mp4",
+  "added": "2026-12-29",
+  "state": "waiting"
+ },
+ {
+  "id": "b52_name",
+  "title": "In this town, you borrow your NAME from the library",
+  "desc": "Two weeks at a time. Bring it back late and you get whatever is left on the shelf.",
+  "tags": [
+   "funny",
+   "in this town",
+   "story",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 43.13,
+  "file": "b52_name.mp4",
+  "added": "2026-12-29",
+  "state": "waiting"
+ },
+ {
+  "id": "b53_time",
+  "title": "In this town, lost TIME gets handed in",
+  "desc": "Five minutes looking for your keys. An hour on hold. It all ends up in a jar. One jar has never been collected.",
+  "tags": [
+   "heartwarming",
+   "in this town",
+   "new year",
+   "story",
+   "animation"
+  ],
+  "seconds": 48.47,
+  "file": "b53_time.mp4",
+  "added": "2026-12-29",
+  "state": "waiting"
+ },
+ {
+  "id": "b54_map",
+  "title": "In this town, whatever happens to the MAP happens to US",
+  "desc": "No food, no drinks, no pets. Ada only had one cup of tea.",
+  "tags": [
+   "in this town",
+   "funny",
+   "mystery",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 40.47,
+  "file": "b54_map.mp4",
+  "added": "2026-12-29",
+  "state": "waiting"
  }
 ]
