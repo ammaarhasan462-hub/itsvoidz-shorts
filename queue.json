@@ -1357,7 +1357,9 @@
   "seconds": 57.23,
   "file": "s54_ropes.mp4",
   "added": "2026-12-29",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-29 22:00",
+  "youtube": "7lgEt-hFvxg"
  },
  {
   "id": "b50_hum",
