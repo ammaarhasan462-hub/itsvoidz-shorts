@@ -1559,7 +1559,9 @@
   "seconds": 48.17,
   "file": "b55_midnight.mp4",
   "added": "2026-12-30",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-30 17:00",
+  "youtube": "db5ClfEfV14"
  },
  {
   "id": "b56_icecream",
