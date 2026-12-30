@@ -1595,7 +1595,9 @@
   "seconds": 46.1,
   "file": "b57_keys.mp4",
   "added": "2026-12-30",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-30 19:00",
+  "youtube": "_AlXWMYisCs"
  },
  {
   "id": "b58_statue",
