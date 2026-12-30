@@ -1577,7 +1577,9 @@
   "seconds": 44.03,
   "file": "b56_icecream.mp4",
   "added": "2026-12-30",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-30 18:00",
+  "youtube": "R0GitcIW36w"
  },
  {
   "id": "b57_keys",
