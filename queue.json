@@ -1458,5 +1458,53 @@
   "file": "s53_phonebox.mp4",
   "added": "2026-12-29",
   "state": "waiting"
+ },
+ {
+  "id": "s55_unicorn",
+  "title": "Scotland's national animal does NOT exist",
+  "desc": "It's a unicorn, and it's official. The lion had something to say about it. Then Wales turned up.",
+  "tags": [
+   "facts",
+   "funny",
+   "scotland",
+   "unicorn",
+   "animation"
+  ],
+  "seconds": 43.0,
+  "file": "s55_unicorn.mp4",
+  "added": "2026-12-30",
+  "state": "waiting"
+ },
+ {
+  "id": "s56_parrot",
+  "title": "A PARROT is refereeing this football match",
+  "desc": "She learned the whistle first. Then she learned the word penalty. And she was right.",
+  "tags": [
+   "football",
+   "funny",
+   "parrot",
+   "referee",
+   "animation"
+  ],
+  "seconds": 46.47,
+  "file": "s56_parrot.mp4",
+  "added": "2026-12-30",
+  "state": "waiting"
+ },
+ {
+  "id": "s57_coat",
+  "title": "There's a man in my room. It's just my COAT.",
+  "desc": "Long coat, hat on top. It gets him every single night. Watch what he's wearing.",
+  "tags": [
+   "horror",
+   "scary story",
+   "creepy",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 42.77,
+  "file": "s57_coat.mp4",
+  "added": "2026-12-30",
+  "state": "waiting"
  }
 ]
