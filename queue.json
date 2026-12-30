@@ -1505,7 +1505,9 @@
   "seconds": 42.77,
   "file": "s57_coat.mp4",
   "added": "2026-12-30",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-30 14:00",
+  "youtube": "KcL3ui8gUlA"
  },
  {
   "id": "s58_pound",
