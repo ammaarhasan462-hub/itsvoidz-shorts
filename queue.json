@@ -1393,7 +1393,9 @@
   "seconds": 41.37,
   "file": "b51_trampoline.mp4",
   "added": "2026-12-29",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-30 22:00",
+  "youtube": "GOU51139HF4"
  },
  {
   "id": "b52_name",
