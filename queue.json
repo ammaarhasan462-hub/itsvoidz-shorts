@@ -1631,6 +1631,8 @@
   "seconds": 45.27,
   "file": "b59_trolley.mp4",
   "added": "2026-12-30",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-30 21:00",
+  "youtube": "d8K5s8Hnj6E"
  }
 ]
