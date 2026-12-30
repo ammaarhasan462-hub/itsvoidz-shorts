@@ -1570,5 +1570,53 @@
   "file": "b56_icecream.mp4",
   "added": "2026-12-30",
   "state": "waiting"
+ },
+ {
+  "id": "b57_keys",
+  "title": "In this town, every baby is born holding a KEY",
+  "desc": "Three hundred and twelve people. Three hundred and twelve keys. Then the hill fell down.",
+  "tags": [
+   "mystery",
+   "in this town",
+   "creepy",
+   "story",
+   "animation"
+  ],
+  "seconds": 46.1,
+  "file": "b57_keys.mp4",
+  "added": "2026-12-30",
+  "state": "waiting"
+ },
+ {
+  "id": "b58_statue",
+  "title": "In this town, statues get a LUNCH BREAK",
+  "desc": "The General has been pointing at the horizon for two hundred years. Nobody ever asked him why.",
+  "tags": [
+   "funny",
+   "in this town",
+   "statue",
+   "story",
+   "animation"
+  ],
+  "seconds": 41.4,
+  "file": "b58_statue.mp4",
+  "added": "2026-12-30",
+  "state": "waiting"
+ },
+ {
+  "id": "b59_trolley",
+  "title": "This shopping trolley only turns LEFT",
+  "desc": "Everybody laughed at the wonky wheel. Then somebody looked at the track.",
+  "tags": [
+   "racing",
+   "funny",
+   "in this town",
+   "trolley",
+   "animation"
+  ],
+  "seconds": 45.27,
+  "file": "b59_trolley.mp4",
+  "added": "2026-12-30",
+  "state": "waiting"
  }
 ]
