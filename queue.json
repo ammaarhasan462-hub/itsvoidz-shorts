@@ -1613,7 +1613,9 @@
   "seconds": 41.4,
   "file": "b58_statue.mp4",
   "added": "2026-12-30",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-30 20:00",
+  "youtube": "7kmI69oN4QA"
  },
  {
   "id": "b59_trolley",
