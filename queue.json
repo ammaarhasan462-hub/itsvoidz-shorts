@@ -1523,7 +1523,9 @@
   "seconds": 49.3,
   "file": "s58_pound.mp4",
   "added": "2026-12-30",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-30 15:00",
+  "youtube": "y7aWQRLGg7I"
  },
  {
   "id": "s59_marathon",
