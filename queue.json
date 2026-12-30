@@ -1473,7 +1473,9 @@
   "seconds": 43.0,
   "file": "s55_unicorn.mp4",
   "added": "2026-12-30",
-  "state": "waiting"
+  "state": "posted",
+  "when": "2026-12-30 13:32",
+  "youtube": "ChDCymcx21Y"
  },
  {
   "id": "s56_parrot",
