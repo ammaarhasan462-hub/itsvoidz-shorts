@@ -1541,7 +1541,9 @@
   "seconds": 44.47,
   "file": "s59_marathon.mp4",
   "added": "2026-12-30",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-30 16:00",
+  "youtube": "m6xSCGYd5io"
  },
  {
   "id": "b55_midnight",
