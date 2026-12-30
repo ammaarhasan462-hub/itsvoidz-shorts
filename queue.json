@@ -1506,5 +1506,69 @@
   "file": "s57_coat.mp4",
   "added": "2026-12-30",
   "state": "waiting"
+ },
+ {
+  "id": "s58_pound",
+  "title": "3 friends paid £30. Where did £1 GO?",
+  "desc": "Nine each, and two in his pocket. That only makes twenty nine. Can you find the other pound before the end?",
+  "tags": [
+   "riddle",
+   "puzzle",
+   "maths",
+   "funny",
+   "animation"
+  ],
+  "seconds": 49.3,
+  "file": "s58_pound.mp4",
+  "added": "2026-12-30",
+  "state": "waiting"
+ },
+ {
+  "id": "s59_marathon",
+  "title": "He finished the marathon NINE DAYS late",
+  "desc": "He was winning at mile four. Then he saw a lady with too much shopping.",
+  "tags": [
+   "running",
+   "marathon",
+   "heartwarming",
+   "funny",
+   "animation"
+  ],
+  "seconds": 44.47,
+  "file": "s59_marathon.mp4",
+  "added": "2026-12-30",
+  "state": "waiting"
+ },
+ {
+  "id": "b55_midnight",
+  "title": "In this town, somebody has to PUSH midnight",
+  "desc": "Every New Year, the clock sticks at one minute to. This year, something was sitting on it.",
+  "tags": [
+   "new year",
+   "in this town",
+   "funny",
+   "heartwarming",
+   "animation"
+  ],
+  "seconds": 48.17,
+  "file": "b55_midnight.mp4",
+  "added": "2026-12-30",
+  "state": "waiting"
+ },
+ {
+  "id": "b56_icecream",
+  "title": "In this town, the ice cream van comes at 3 A.M.",
+  "desc": "He doesn't want money. He just wants you to think of a nice day. Watch the photo on the wall.",
+  "tags": [
+   "horror",
+   "in this town",
+   "scary story",
+   "creepy",
+   "animation"
+  ],
+  "seconds": 44.03,
+  "file": "b56_icecream.mp4",
+  "added": "2026-12-30",
+  "state": "waiting"
  }
 ]
