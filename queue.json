@@ -1783,7 +1783,9 @@
   "seconds": 46.23,
   "file": "b62_thursday.mp4",
   "added": "2026-12-31",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-31 19:00",
+  "youtube": "YcV2J8uSGtQ"
  },
  {
   "id": "b63_firework",
