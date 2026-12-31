@@ -1693,7 +1693,9 @@
   "seconds": 47.7,
   "file": "s62_flight.mp4",
   "added": "2026-12-31",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-31 14:00",
+  "youtube": "vsQiok2UgAY"
  },
  {
   "id": "b60_yawn",
