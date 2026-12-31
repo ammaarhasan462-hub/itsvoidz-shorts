@@ -1729,7 +1729,9 @@
   "seconds": 43.9,
   "file": "s63_goats.mp4",
   "added": "2026-12-31",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-31 16:00",
+  "youtube": "9vuNFA_SSz0"
  },
  {
   "id": "s64_crisp",
