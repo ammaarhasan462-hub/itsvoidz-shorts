@@ -1801,7 +1801,9 @@
   "seconds": 46.57,
   "file": "b63_firework.mp4",
   "added": "2026-12-31",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-31 20:00",
+  "youtube": "xdr5z_rn-08"
  },
  {
   "id": "b64_chair",
