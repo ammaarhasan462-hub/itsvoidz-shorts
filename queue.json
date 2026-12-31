@@ -1673,7 +1673,9 @@
   "seconds": 43.8,
   "file": "s61_book.mp4",
   "added": "2026-12-31",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-31 13:00",
+  "youtube": "utmtlsHPJ2A"
  },
  {
   "id": "s62_flight",
