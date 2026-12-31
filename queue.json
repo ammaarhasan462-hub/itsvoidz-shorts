@@ -1747,7 +1747,9 @@
   "seconds": 45.33,
   "file": "s64_crisp.mp4",
   "added": "2026-12-31",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-31 17:00",
+  "youtube": "jK-8uz-SyI4"
  },
  {
   "id": "b61_boat",
