@@ -1642,5 +1642,69 @@
   "state": "scheduled",
   "when": "2026-12-30 21:00",
   "youtube": "d8K5s8Hnj6E"
+ },
+ {
+  "id": "s60_keepers",
+  "title": "This team signed ELEVEN goalkeepers",
+  "desc": "They have never let in a goal. They have never scored one either. Then it goes to penalties.",
+  "tags": [
+   "football",
+   "funny",
+   "goalkeeper",
+   "story",
+   "animation"
+  ],
+  "seconds": 46.97,
+  "file": "s60_keepers.mp4",
+  "added": "2026-12-31",
+  "state": "waiting"
+ },
+ {
+  "id": "s61_book",
+  "title": "This book knows what I'm doing RIGHT NOW",
+  "desc": "It came from the library with no title. Go back and look at the doorway in the very first shot.",
+  "tags": [
+   "horror",
+   "scary story",
+   "creepy",
+   "book",
+   "animation"
+  ],
+  "seconds": 43.8,
+  "file": "s61_book.mp4",
+  "added": "2026-12-31",
+  "state": "waiting"
+ },
+ {
+  "id": "s62_flight",
+  "title": "The SHORTEST flight in the world",
+  "desc": "Ninety seconds, if the wind is bad. Barry has packed a neck pillow. The flight is real: Westray to Papa Westray, in Scotland.",
+  "tags": [
+   "facts",
+   "funny",
+   "plane",
+   "scotland",
+   "animation"
+  ],
+  "seconds": 47.7,
+  "file": "s62_flight.mp4",
+  "added": "2026-12-31",
+  "state": "waiting"
+ },
+ {
+  "id": "b60_yawn",
+  "title": "In this town, there's only ONE yawn",
+  "desc": "We all have to share it. Then somebody didn't give it back. Try to get to the end without doing it.",
+  "tags": [
+   "funny",
+   "in this town",
+   "yawn",
+   "cat",
+   "animation"
+  ],
+  "seconds": 40.77,
+  "file": "b60_yawn.mp4",
+  "added": "2026-12-31",
+  "state": "waiting"
  }
 ]

@@ -93,6 +93,9 @@ def sfx(n):
     if n=='elevator':t=tt(1.);return nrm(np.concatenate([tone(988,.45,((1,1),(2,.3)))*env(.45,.003,2.6),tone(784,.8,((1,1),(2,.3)))*env(.8,.003,2.8)]),.42)
     if n=='clap':return nrm(sum(np.pad(bp(noise(.09),700,3800)*env(.09,.001,3),(int(o*SR),int((.05-o)*SR)))[:int(.13*SR)] for o in(0,.012,.026)),.6)
     if n=='crack':return nrm(bp(noise(.16),500,5200)*env(.16,.001,4.5)+sweep(420,120,.16)*env(.16,.001,4),.7)
+    if n=='crunch':
+        # biting a crisp: a hard first crack, then a handful of smaller ones
+        x=np.zeros(int(.5*SR));[x.__setitem__(slice(int(o*SR),int(o*SR)+int(.05*SR)),x[int(o*SR):int(o*SR)+int(.05*SR)]+bp(noise(.05),900,7500)*env(.05,.0006,3.2)*g) for o,g in((0,1.),(.018,.7),(.05,.55),(.075,.8),(.12,.4),(.16,.55),(.21,.3),(.26,.35),(.33,.2))];return nrm(x,.8)
     if n in('hum','humlow'):
         # a wordless hummed tune, and the same tune from something much bigger
         k=1. if n=='hum' else .25;out=[]
