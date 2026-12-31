@@ -1770,5 +1770,37 @@
   "file": "b62_thursday.mp4",
   "added": "2026-12-31",
   "state": "waiting"
+ },
+ {
+  "id": "b63_firework",
+  "title": "This FIREWORK is scared of loud noises",
+  "desc": "In this town, fireworks have feelings. Boris is the biggest one we've got, and he wears earmuffs.",
+  "tags": [
+   "new year",
+   "fireworks",
+   "heartwarming",
+   "in this town",
+   "animation"
+  ],
+  "seconds": 46.57,
+  "file": "b63_firework.mp4",
+  "added": "2026-12-31",
+  "state": "waiting"
+ },
+ {
+  "id": "b64_chair",
+  "title": "In this town, every table has one EXTRA chair",
+  "desc": "It's for the guest. Nobody has ever seen it. Watch who the family looks at.",
+  "tags": [
+   "horror",
+   "in this town",
+   "scary story",
+   "twist",
+   "animation"
+  ],
+  "seconds": 45.1,
+  "file": "b64_chair.mp4",
+  "added": "2026-12-31",
+  "state": "waiting"
  }
 ]
