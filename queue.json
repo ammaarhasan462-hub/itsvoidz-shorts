@@ -1711,7 +1711,9 @@
   "seconds": 40.77,
   "file": "b60_yawn.mp4",
   "added": "2026-12-31",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-31 15:00",
+  "youtube": "4kY544zBU0A"
  },
  {
   "id": "s63_goats",
