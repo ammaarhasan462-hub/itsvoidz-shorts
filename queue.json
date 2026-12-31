@@ -1765,7 +1765,9 @@
   "seconds": 43.5,
   "file": "b61_boat.mp4",
   "added": "2026-12-31",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-31 18:00",
+  "youtube": "ZcC51inscDg"
  },
  {
   "id": "b62_thursday",
