@@ -1706,5 +1706,69 @@
   "file": "b60_yawn.mp4",
   "added": "2026-12-31",
   "state": "waiting"
+ },
+ {
+  "id": "s63_goats",
+  "title": "3 doors. 2 goats. 1 car. Would you SWAP?",
+  "desc": "Most people get this wrong. Pick a door before he does. The goat knows more than you think.",
+  "tags": [
+   "riddle",
+   "puzzle",
+   "maths",
+   "funny",
+   "animation"
+  ],
+  "seconds": 43.9,
+  "file": "s63_goats.mp4",
+  "added": "2026-12-31",
+  "state": "waiting"
+ },
+ {
+  "id": "s64_crisp",
+  "title": "He tried to eat ONE crisp in a silent library",
+  "desc": "He waited forty minutes for a noise loud enough to hide it. Sound on for this one.",
+  "tags": [
+   "funny",
+   "library",
+   "crisps",
+   "story",
+   "animation"
+  ],
+  "seconds": 45.33,
+  "file": "s64_crisp.mp4",
+  "added": "2026-12-31",
+  "state": "waiting"
+ },
+ {
+  "id": "b61_boat",
+  "title": "In this town, we have a BOAT race. There's no river.",
+  "desc": "We cut holes in the bottom and run. It works very well, as long as nothing changes.",
+  "tags": [
+   "sport",
+   "in this town",
+   "funny",
+   "race",
+   "animation"
+  ],
+  "seconds": 43.5,
+  "file": "b61_boat.mp4",
+  "added": "2026-12-31",
+  "state": "waiting"
+ },
+ {
+  "id": "b62_thursday",
+  "title": "In this town, one street only exists on THURSDAYS",
+  "desc": "The rest of the week it is a wall. Hal stayed past midnight to find out where it goes.",
+  "tags": [
+   "mystery",
+   "in this town",
+   "heartwarming",
+   "story",
+   "animation"
+  ],
+  "seconds": 46.23,
+  "file": "b62_thursday.mp4",
+  "added": "2026-12-31",
+  "state": "waiting"
  }
 ]
