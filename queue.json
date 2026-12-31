@@ -1819,6 +1819,8 @@
   "seconds": 45.1,
   "file": "b64_chair.mp4",
   "added": "2026-12-31",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2026-12-31 21:00",
+  "youtube": "WYzwcPYbPNU"
  }
 ]
