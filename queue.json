@@ -1873,7 +1873,9 @@
   "seconds": 50.6,
   "file": "s67_interview.mp4",
   "added": "2027-01-01",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2027-01-01 18:00",
+  "youtube": "UbiLCm5LglY"
  },
  {
   "id": "s68_pirates",
