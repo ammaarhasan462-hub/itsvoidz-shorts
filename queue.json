@@ -1909,7 +1909,9 @@
   "seconds": 54.03,
   "file": "s69_toilet.mp4",
   "added": "2027-01-01",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2027-01-01 20:00",
+  "youtube": "jfCfefam9eg"
  },
  {
   "id": "b65_posters",
