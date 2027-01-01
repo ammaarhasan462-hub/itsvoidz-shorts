@@ -1886,5 +1886,101 @@
   "file": "s68_pirates.mp4",
   "added": "2027-01-01",
   "state": "waiting"
+ },
+ {
+  "id": "s69_toilet",
+  "title": "They ONLY score when Dave's in the toilet",
+  "desc": "Twenty six years. Three hundred and eleven goals. He has heard every one of them.",
+  "tags": [
+   "football",
+   "funny",
+   "fans",
+   "story",
+   "animation"
+  ],
+  "seconds": 54.03,
+  "file": "s69_toilet.mp4",
+  "added": "2027-01-01",
+  "state": "waiting"
+ },
+ {
+  "id": "b65_posters",
+  "title": "In this town, MISSING posters go up the day BEFORE",
+  "desc": "Nobody knows who puts them up. This morning, Tilda found one of herself.",
+  "tags": [
+   "horror",
+   "in this town",
+   "scary story",
+   "mystery",
+   "animation"
+  ],
+  "seconds": 46.57,
+  "file": "b65_posters.mp4",
+  "added": "2027-01-01",
+  "state": "waiting"
+ },
+ {
+  "id": "b66_monday",
+  "title": "In this town, we FIRED Monday",
+  "desc": "Four thousand votes against. One for. That was his mum.",
+  "tags": [
+   "in this town",
+   "funny",
+   "monday",
+   "new year",
+   "animation"
+  ],
+  "seconds": 46.43,
+  "file": "b66_monday.mp4",
+  "added": "2027-01-01",
+  "state": "waiting"
+ },
+ {
+  "id": "b67_chairs",
+  "title": "In this town, MUSICAL CHAIRS is a serious sport",
+  "desc": "Sixty players. One chair. And the music will not stop. Nobody saw the winner coming.",
+  "tags": [
+   "in this town",
+   "sport",
+   "funny",
+   "musical chairs",
+   "animation"
+  ],
+  "seconds": 44.73,
+  "file": "b67_chairs.mp4",
+  "added": "2027-01-01",
+  "state": "waiting"
+ },
+ {
+  "id": "b68_parcel",
+  "title": "In this town, we have passed one PARCEL around for 90 YEARS",
+  "desc": "One night in every house. Do not open it. Tonight, it was my turn.",
+  "tags": [
+   "mystery",
+   "in this town",
+   "heartwarming",
+   "story",
+   "animation"
+  ],
+  "seconds": 49.13,
+  "file": "b68_parcel.mp4",
+  "added": "2027-01-01",
+  "state": "waiting"
+ },
+ {
+  "id": "b69_ninja",
+  "title": "Can you find the NINJA? Level 5 is IMPOSSIBLE",
+  "desc": "Five levels. A few seconds each. Nobody has ever got the last one.",
+  "tags": [
+   "puzzle",
+   "ninja",
+   "find it",
+   "funny",
+   "animation"
+  ],
+  "seconds": 40.27,
+  "file": "b69_ninja.mp4",
+  "added": "2027-01-01",
+  "state": "waiting"
  }
 ]
