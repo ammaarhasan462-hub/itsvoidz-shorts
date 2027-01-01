@@ -1891,7 +1891,9 @@
   "seconds": 49.23,
   "file": "s68_pirates.mp4",
   "added": "2027-01-01",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2027-01-01 19:00",
+  "youtube": "SZ_MvY-aXtc"
  },
  {
   "id": "s69_toilet",
