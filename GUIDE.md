@@ -51,6 +51,8 @@ F.add(mesh,T(x,y,z)@RY(a)@Sc(k)) F.sign F.glow F.light F.burst F.puff F.stars F.
 - Anime-style block stories: start with `from anime import *` (includes everything in sets): `village dojo torii lans aura slash SW['blue']`, hats `messy messylong`, spec keys `coat trim horns`, faces `cold demon`. Characters, powers and plots must be original, never lookalikes from a real show. See `kit/anime.py`.
 - Framing: the picture is about 0.45 x distance wide at fov 44. Two people at x=+-.6 need the camera 5.5 away, three at +-.95 need 6.5, four or five need 7.5.
 - Light: keep a front `F.light` near a stickman at .8 or less, or the white face washes out.
+- Far-away voice (1 Jan 2027): `S.shot(...,far=(0,2))` makes those word numbers of the shot sound distant and echoing. To make counted seconds last real seconds, give each word its own shot with the same camera and `min=.95`.
+- `lathe` rings need `cap=False` (7th argument) or they get filled in with a flat disc.
 - New sound 31 Dec 2026: `crunch` (biting a crisp).
 - Props are in `kit/props.py`, sounds in `kit/audio.py` (`sfx`), and both are easy to add to.
 - People are about 1.8 tall and stand at y=0; the camera usually sits at z 4 to 11, y 1.2 to 2.4, looking down -z.

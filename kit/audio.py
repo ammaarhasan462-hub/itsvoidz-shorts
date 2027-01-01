@@ -144,7 +144,12 @@ def mix(story,tl,dur,out):
         e=min(n,i+len(s))
         if e>i:b[i:e]+=s[:e-i]*g
     for sh in tl:
-        if len(sh['voice']):put(v,sh['t0']+sh['pre'],sh['voice'])
+        if len(sh['voice']):
+            vo=sh['voice'].copy()
+            for k in sh.get('far',()):  # word numbers that sound far away: duller, quieter, with repeats
+                i,j=(int((t-sh['pre'])*SR) for t in sh['words'][k][:2]);i=max(0,i-int(.03*SR));j=min(len(vo),j+int(.06*SR));w=bp(vo[i:j],250,2200);vo[i:j]=w*.75
+                for d,g in((.13,.34),(.27,.2),(.42,.11)):put(v,sh['t0']+sh['pre']+i/SR+d,w,g)
+            put(v,sh['t0']+sh['pre'],vo)
         for q in sh['sfx']:
             when,name=q[0],q[1];g=q[2] if len(q)>2 else 1.
             if isinstance(when,str):

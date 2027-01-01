@@ -4,8 +4,8 @@ from kit import *; import props
 FPS=30
 class Story:
     def __init__(s,id,title,style='stick',voice=None,speed=None,music='bright',desc='',tags=()):s.id,s.title,s.style,s.music,s.desc,s.tags=id,title,style,music,desc,list(tags);s.voice=voice or('am_michael' if style=='stick' else 'am_puck');s.speed=speed or 1.17;s.shots=[]
-    def shot(s,text,world,cam,draw=None,mood=None,pre=0,hold=.12,sfx=(),env=None,flash=0,lines=0,speed=None,sc=None,sr=None,drift=1.,cap=True,ease_=True,min=0,fadeout=0):
-        s.shots.append(dict(text=text,world=world,cam=cam,draw=draw,mood=mood or world.mood,pre=pre,hold=hold,sfx=list(sfx),env=env or{},flash=flash,lines=lines,speed=speed,sc=sc,sr=sr or world.sr,drift=drift,cap=cap,ease=ease_,min=min,fadeout=fadeout))
+    def shot(s,text,world,cam,draw=None,mood=None,pre=0,hold=.12,sfx=(),env=None,flash=0,lines=0,speed=None,sc=None,sr=None,drift=1.,cap=True,ease_=True,min=0,fadeout=0,far=()):
+        s.shots.append(dict(text=text,world=world,cam=cam,draw=draw,mood=mood or world.mood,pre=pre,hold=hold,sfx=list(sfx),env=env or{},flash=flash,lines=lines,speed=speed,sc=sc,sr=sr or world.sr,drift=drift,cap=cap,ease=ease_,min=min,fadeout=fadeout,far=far))
 def mkenv(mood,over,eye,tgt,fov,roll,smc,smr):
     d=dict(MOODS[mood]);d.update(over);e=Env();eye,tgt=np.array(eye,float),np.array(tgt,float);f=tgt-eye;f/=np.linalg.norm(f);r=np.cross(f,(0,1,0.));r/=np.linalg.norm(r);u=np.cross(r,f)
     if roll:c,q=math.cos(roll),math.sin(roll);r,u=r*c+u*q,u*c-r*q

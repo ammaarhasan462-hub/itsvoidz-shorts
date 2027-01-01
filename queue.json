@@ -1822,5 +1822,69 @@
   "state": "scheduled",
   "when": "2026-12-31 21:00",
   "youtube": "WYzwcPYbPNU"
+ },
+ {
+  "id": "s65_bees",
+  "title": "Scientists taught BEES to play football",
+  "desc": "This is real. One of them did it 117 times, and nobody was even paying her.",
+  "tags": [
+   "facts",
+   "football",
+   "bees",
+   "funny",
+   "animation"
+  ],
+  "seconds": 46.97,
+  "file": "s65_bees.mp4",
+  "added": "2027-01-01",
+  "state": "waiting"
+ },
+ {
+  "id": "s66_echo",
+  "title": "My ECHO is getting closer",
+  "desc": "Two seconds. Then one. The cliff has not moved. Listen to the last one.",
+  "tags": [
+   "horror",
+   "scary story",
+   "camping",
+   "echo",
+   "animation"
+  ],
+  "seconds": 49.13,
+  "file": "s66_echo.mp4",
+  "added": "2027-01-01",
+  "state": "waiting"
+ },
+ {
+  "id": "s67_interview",
+  "title": "Two men. One job interview. NEITHER is the boss.",
+  "desc": "They both thought the other one was in charge. It went surprisingly well.",
+  "tags": [
+   "funny",
+   "work",
+   "job interview",
+   "plot twist",
+   "animation"
+  ],
+  "seconds": 50.6,
+  "file": "s67_interview.mp4",
+  "added": "2027-01-01",
+  "state": "waiting"
+ },
+ {
+  "id": "s68_pirates",
+  "title": "3 pirates. 100 coins. He kept 99 and they voted YES.",
+  "desc": "Nobody is being nice. It is just maths. Can you see why it works before he explains it?",
+  "tags": [
+   "riddle",
+   "puzzle",
+   "pirates",
+   "logic",
+   "animation"
+  ],
+  "seconds": 49.23,
+  "file": "s68_pirates.mp4",
+  "added": "2027-01-01",
+  "state": "waiting"
  }
 ]
