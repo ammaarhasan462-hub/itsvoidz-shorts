@@ -1837,7 +1837,9 @@
   "seconds": 46.97,
   "file": "s65_bees.mp4",
   "added": "2027-01-01",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2027-01-01 16:00",
+  "youtube": "FPkw0PdonBw"
  },
  {
   "id": "s66_echo",
