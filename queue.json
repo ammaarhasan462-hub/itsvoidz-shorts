@@ -1855,7 +1855,9 @@
   "seconds": 49.13,
   "file": "s66_echo.mp4",
   "added": "2027-01-01",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2027-01-01 17:00",
+  "youtube": "4-Kxe46ql8I"
  },
  {
   "id": "s67_interview",
