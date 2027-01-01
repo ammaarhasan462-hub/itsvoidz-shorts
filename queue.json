@@ -1927,7 +1927,9 @@
   "seconds": 46.57,
   "file": "b65_posters.mp4",
   "added": "2027-01-01",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2027-01-01 21:00",
+  "youtube": "A34OMqpvqgQ"
  },
  {
   "id": "b66_monday",
