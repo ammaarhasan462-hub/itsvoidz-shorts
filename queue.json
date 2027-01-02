@@ -2027,7 +2027,9 @@
   "seconds": 54.4,
   "file": "b70_rope.mp4",
   "added": "2027-01-02",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2027-01-02 16:00",
+  "youtube": "T0UTrYt2eM0"
  },
  {
   "id": "b71_shoes",
