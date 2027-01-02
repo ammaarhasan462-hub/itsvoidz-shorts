@@ -2045,7 +2045,9 @@
   "seconds": 49.73,
   "file": "b71_shoes.mp4",
   "added": "2027-01-02",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2027-01-02 17:00",
+  "youtube": "1jYAHHVhZRM"
  },
  {
   "id": "s73_liar",
