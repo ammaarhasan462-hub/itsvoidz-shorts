@@ -2099,7 +2099,9 @@
   "seconds": 40.67,
   "file": "b72_satnav.mp4",
   "added": "2027-01-02",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2027-01-02 20:00",
+  "youtube": "ABlJrf-TmBQ"
  },
  {
   "id": "s70_runup",
