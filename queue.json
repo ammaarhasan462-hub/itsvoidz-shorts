@@ -2081,7 +2081,9 @@
   "seconds": 43.13,
   "file": "s74_bill.mp4",
   "added": "2027-01-02",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2027-01-02 19:00",
+  "youtube": "81HCoeNn7b8"
  },
  {
   "id": "b72_satnav",
