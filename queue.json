@@ -2117,7 +2117,9 @@
   "seconds": 50.9,
   "file": "s70_runup.mp4",
   "added": "2027-01-02",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2027-01-02 21:00",
+  "youtube": "7VBOsjk5Ek0"
  },
  {
   "id": "s72_jelly",
