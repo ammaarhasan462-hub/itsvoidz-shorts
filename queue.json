@@ -2009,7 +2009,9 @@
   "seconds": 48.17,
   "file": "s71_goodnight.mp4",
   "added": "2027-01-02",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2027-01-02 15:00",
+  "youtube": "5JLLwrWWJ-U"
  },
  {
   "id": "b70_rope",
