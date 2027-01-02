@@ -2063,7 +2063,9 @@
   "seconds": 52.67,
   "file": "s73_liar.mp4",
   "added": "2027-01-02",
-  "state": "waiting"
+  "state": "scheduled",
+  "when": "2027-01-02 18:00",
+  "youtube": "HixUSy9v35k"
  },
  {
   "id": "s74_bill",
