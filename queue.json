@@ -1994,5 +1994,101 @@
   "file": "b69_ninja.mp4",
   "added": "2027-01-01",
   "state": "waiting"
+ },
+ {
+  "id": "s71_goodnight",
+  "title": "I live ALONE. So who is it saying goodnight to?",
+  "desc": "Every night I say goodnight to my smart speaker. Last night it said goodnight to two people.",
+  "tags": [
+   "horror",
+   "scary story",
+   "creepy",
+   "animation",
+   "smart speaker"
+  ],
+  "seconds": 48.17,
+  "file": "s71_goodnight.mp4",
+  "added": "2027-01-02",
+  "state": "waiting"
+ },
+ {
+  "id": "b70_rope",
+  "title": "In this town, a ROPE hangs down from the sky",
+  "desc": "Nobody knows what it is tied to. Every morning it is a tiny bit longer. Then Tansy got a closer look.",
+  "tags": [
+   "mystery",
+   "in this town",
+   "heartwarming",
+   "story",
+   "animation"
+  ],
+  "seconds": 54.4,
+  "file": "b70_rope.mp4",
+  "added": "2027-01-02",
+  "state": "waiting"
+ },
+ {
+  "id": "b71_shoes",
+  "title": "In this town, your SHOES must point away from the house",
+  "desc": "Toes to the street. Every night. Last night Wilf was in a hurry.",
+  "tags": [
+   "horror",
+   "in this town",
+   "scary story",
+   "creepy",
+   "animation"
+  ],
+  "seconds": 49.73,
+  "file": "b71_shoes.mp4",
+  "added": "2027-01-02",
+  "state": "waiting"
+ },
+ {
+  "id": "s73_liar",
+  "title": "2 doors. 1 LIAR. You get ONE question.",
+  "desc": "One guard always lies. One always tells the truth. Can you work it out before Nina does?",
+  "tags": [
+   "riddle",
+   "puzzle",
+   "funny",
+   "logic",
+   "animation"
+  ],
+  "seconds": 52.67,
+  "file": "s73_liar.mp4",
+  "added": "2027-01-02",
+  "state": "waiting"
+ },
+ {
+  "id": "s74_bill",
+  "title": "They have been fighting over the BILL for 30 years",
+  "desc": "I will get this. No, I will get this. It started in 1994 and the waiter has grandchildren now.",
+  "tags": [
+   "funny",
+   "comedy",
+   "restaurant",
+   "story",
+   "animation"
+  ],
+  "seconds": 43.13,
+  "file": "s74_bill.mp4",
+  "added": "2027-01-02",
+  "state": "waiting"
+ },
+ {
+  "id": "b72_satnav",
+  "title": "In this town, the SAT NAV is always right",
+  "desc": "It said turn left into the pond. So we turned left into the pond. Then it said the town was in the wrong place.",
+  "tags": [
+   "funny",
+   "in this town",
+   "sat nav",
+   "comedy",
+   "animation"
+  ],
+  "seconds": 40.67,
+  "file": "b72_satnav.mp4",
+  "added": "2027-01-02",
+  "state": "waiting"
  }
 ]

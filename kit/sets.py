@@ -1,8 +1,11 @@
 """ready-made places. from sets import * gives everything in props too."""
 from props import *
+def lower(w,y=-.10):
+    """drop the ground just added a little, so it does not flicker through a road or pitch laid on top"""
+    w.items[-1]=w.items[-1].move(0,y,0)
 def townset(mood='day',seed=2,lit=None,w=6.6,n=8,x=7.6,sr=15,z0=-3,grass=16000,trees=G1,lamps=4,ground_='#63b34a',cols=None):
     """block town: houses both sides of a road running to -z"""
-    s=World(mood,seed);ground(s,ground_);dark=mood in('night','dusk','storm','noir','dim');s.add(road(200,w,'#50545e' if dark else '#8a8f9c',kerb='#d8cfbd'),0,0,-70);town(s,n=n,z0=z0,x=x,lit=lit,trees=trees);hills(s);clouds(s)
+    s=World(mood,seed);ground(s,ground_);lower(s);dark=mood in('night','dusk','storm','noir','dim');s.add(road(200,w,'#50545e' if dark else '#8a8f9c',kerb='#d8cfbd'),0,0,-70);town(s,n=n,z0=z0,x=x,lit=lit,trees=trees);hills(s);clouds(s)
     if grass:s.add(grass_field(s.rng,grass,-13,13,-26,8,.24,avoid=lambda a,b:abs(a)<w/2+2.0,**({'cols':cols} if cols else {})))
     for i in range(lamps):
         for sx in(-1,1):s.add(lamp(lit=bool(lit),side=-sx),sx*(w/2+1.3),0,-3-i*9)
@@ -14,7 +17,7 @@ def square(mood='day',seed=2,lit=None,r=12,paving='#d8cbb0',sr=13):
     for a in(-2.95,-2.2,-1.35,-.9,-.2):s.add(tree(s.rng,s.rng.uniform(3,4)),math.cos(a)*r*.86,0,-1+math.sin(a)*r*.80)
     hills(s);clouds(s);s.add(grass_field(s.rng,9000,-15,15,-16,7,.24,avoid=lambda a,b:(a**2+(b+1)**2)**.5<r*.83));s.sr=sr;return s
 def city(mood='day',seed=3,n=9,lit=False,side=None):
-    s=World(mood,seed);ground(s,'#8fb873' if mood=='day' else '#4a5a48');s.add(road(200,7.4,kerb='#cfc9bd'),0,0,-60);r=s.rng
+    s=World(mood,seed);ground(s,'#8fb873' if mood=='day' else '#4a5a48');lower(s);s.add(road(200,7.4,kerb='#cfc9bd'),0,0,-60);r=s.rng
     for i in range(n):
         for sx in(-1,1):
             if side==sx and i==0:continue
@@ -32,7 +35,7 @@ def field(mood='day',seed=3,c='#63b34a',trees=10,near=9,far=24,sr=14,grass=13000
     s.sr=sr;return s
 def stadium(mood='day',seed=4,boards=('GOAL!','PIES £2','VOIDZ FC','KICK IT'),sides=True,rows=8):
     """pitch with the goal at z=-20 and stands; bounce the fans with crowd(F)"""
-    s=World(mood,seed);ground(s,'#4a9a3e');s.add(pitch());s.add(goal(),0,0,-20);st,cr=stand(s.rng,34,rows);s.add(st,0,0,-26);s.crowd=[(c,0,-26,0) for c in cr]
+    s=World(mood,seed);ground(s,'#4a9a3e');lower(s);s.add(pitch());s.add(goal(),0,0,-20);st,cr=stand(s.rng,34,rows);s.add(st,0,0,-26);s.crowd=[(c,0,-26,0) for c in cr]
     for sx in(-1,1):
         if sides:st,cr=stand(s.rng,34,6);s.add(st,sx*19,0,-6,ry=-sx*math.pi/2);s.crowd+=[(c,sx*19,-6,-sx*math.pi/2) for c in cr]
         s.add(floodlight(13),sx*20,0,-27)
