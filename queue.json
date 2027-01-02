@@ -2090,5 +2090,69 @@
   "file": "b72_satnav.mp4",
   "added": "2027-01-02",
   "state": "waiting"
+ },
+ {
+  "id": "s70_runup",
+  "title": "The LONGEST run-up in football history",
+  "desc": "Cup final. Last penalty. And he starts walking backwards. Out of the stadium.",
+  "tags": [
+   "football",
+   "funny",
+   "penalty",
+   "story",
+   "animation"
+  ],
+  "seconds": 50.9,
+  "file": "s70_runup.mp4",
+  "added": "2027-01-02",
+  "state": "waiting"
+ },
+ {
+  "id": "s72_jelly",
+  "title": "This animal can turn back into a BABY",
+  "desc": "The immortal jellyfish is real. Poor Maureen in the pensions office has had enough of it.",
+  "tags": [
+   "facts",
+   "funny",
+   "animals",
+   "jellyfish",
+   "animation"
+  ],
+  "seconds": 50.3,
+  "file": "s72_jelly.mp4",
+  "added": "2027-01-02",
+  "state": "waiting"
+ },
+ {
+  "id": "b73_penalties",
+  "title": "In this town, every argument is settled by PENALTIES",
+  "desc": "Washing up. Court cases. Bank robberies. And nobody has ever scored against my gran.",
+  "tags": [
+   "football",
+   "in this town",
+   "funny",
+   "heartwarming",
+   "animation"
+  ],
+  "seconds": 41.6,
+  "file": "b73_penalties.mp4",
+  "added": "2027-01-02",
+  "state": "waiting"
+ },
+ {
+  "id": "b74_robot",
+  "title": "In this town, ONE of us is a robot",
+  "desc": "Every year we do the test. Nobody has ever found out who it is. This year Jonah made his own.",
+  "tags": [
+   "mystery",
+   "in this town",
+   "creepy",
+   "robot",
+   "animation"
+  ],
+  "seconds": 48.07,
+  "file": "b74_robot.mp4",
+  "added": "2027-01-02",
+  "state": "waiting"
  }
 ]
